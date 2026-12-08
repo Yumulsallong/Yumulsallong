@@ -1,0 +1,162 @@
+{
+  "target_count": 1000,
+  "max_k": 40,
+  "random_seed": 42,
+  "random_trials": 100,
+  "model_id": "E_B",
+  "image_used": false,
+  "target_population_preserved": true,
+  "q75": 0.8460006713867188,
+  "q95": 0.8907607793807983,
+  "candidate_pools": {
+    "BASELINE": {
+      "candidate_count": 1000,
+      "unique_name_count": 617
+    },
+    "STRICT": {
+      "candidate_count": 678,
+      "unique_name_count": 441
+    },
+    "RELAXED": {
+      "candidate_count": 877,
+      "unique_name_count": 570
+    }
+  },
+  "experiment_count": 9,
+  "expected_result_count": 360,
+  "curve_count": 360,
+  "selection_count": 360,
+  "priority_review_count": 19,
+  "priority_review_ids": [
+    "PS0100100901200116900000",
+    "PS0100100901200116500000",
+    "PS0100100201802711600000",
+    "PS0100100201100795100000",
+    "PS0100100800103061900000",
+    "PS0100100500108622000000",
+    "PS0100439800200088300000",
+    "PS0100303700100013500000",
+    "PS0100303700100011800000",
+    "PS0100100102102926900000",
+    "PS0100328800100279600000",
+    "PS0100328800100344300000",
+    "PS0100328800100344600000",
+    "PS0100330900100440700000",
+    "PS0100314300300069600000",
+    "PS0100318400104012600000",
+    "PS0100100902001709600000",
+    "PS0100348000100327300000",
+    "PS0100319100700969000000"
+  ],
+  "validations": [
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "BASELINE_S1_INV"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "BASELINE_S3_SQRT"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "BASELINE_S3_INV"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "STRICT_S1_INV"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "STRICT_S3_SQRT"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "STRICT_S3_INV"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "RELAXED_S1_INV"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "RELAXED_S3_SQRT"
+    },
+    {
+      "count_passed": true,
+      "unique_id_passed": true,
+      "unique_name_passed": true,
+      "candidate_constraint_passed": true,
+      "finite_passed": true,
+      "range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true,
+      "experiment_id": "RELAXED_S3_INV"
+    }
+  ],
+  "overall_passed": true
+}
