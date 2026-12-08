@@ -1,0 +1,93 @@
+{
+  "validation": {
+    "target_count": 1000,
+    "input_count": 1000,
+    "output_count": 1000,
+    "unique_id_count": 1000,
+    "duplicate_id_count": 0,
+    "missing_id_count": 0,
+    "same_id_order": true,
+    "same_sampling_metadata": true,
+    "material_mismatch_count": 0,
+    "analysis_eligible_count": 1000,
+    "analysis_ineligible_count": 0,
+    "passed": true
+  },
+  "duplicate_names": {
+    "valid_name_count": 1000,
+    "unique_name_count": 617,
+    "duplicate_name_group_count": 161,
+    "duplicate_name_count": 383,
+    "records_in_duplicate_groups": 544,
+    "duplicate_name_ratio": 38.3
+  },
+  "field_quality": {
+    "name": {
+      "valid_count": 1000,
+      "missing_count": 0,
+      "coverage_ratio": 100.0
+    },
+    "era": {
+      "valid_count": 960,
+      "missing_count": 40,
+      "coverage_ratio": 96.0
+    },
+    "material": {
+      "valid_count": 1000,
+      "missing_count": 0,
+      "coverage_ratio": 100.0
+    },
+    "purpose": {
+      "valid_count": 838,
+      "missing_count": 162,
+      "coverage_ratio": 83.8
+    },
+    "museum": {
+      "valid_count": 1000,
+      "missing_count": 0,
+      "coverage_ratio": 100.0
+    },
+    "description": {
+      "valid_count": 754,
+      "missing_count": 246,
+      "coverage_ratio": 75.4
+    },
+    "keywords": {
+      "valid_count": 420,
+      "missing_count": 580,
+      "coverage_ratio": 42.0
+    },
+    "text_a": {
+      "valid_count": 1000,
+      "missing_count": 0,
+      "coverage_ratio": 100.0
+    },
+    "text_b": {
+      "valid_count": 1000,
+      "missing_count": 0,
+      "coverage_ratio": 100.0
+    },
+    "text_c": {
+      "valid_count": 1000,
+      "missing_count": 0,
+      "coverage_ratio": 100.0
+    }
+  },
+  "text_lengths": {
+    "text_a": {
+      "min_length": 1,
+      "max_length": 32,
+      "average_length": 6.83
+    },
+    "text_b": {
+      "min_length": 2,
+      "max_length": 43,
+      "average_length": 16.2
+    },
+    "text_c": {
+      "min_length": 2,
+      "max_length": 437,
+      "average_length": 87.53
+    }
+  }
+}
