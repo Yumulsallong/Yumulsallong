@@ -1,0 +1,57 @@
+{
+  "target_count": 1000,
+  "model_id": "E_B",
+  "model_name": "intfloat/multilingual-e5-small",
+  "embedding_dimension": 384,
+  "similarity_shape": [
+    1000,
+    1000
+  ],
+  "similarity_matrix_size_bytes": 4000000,
+  "input_validation": {
+    "document_count_passed": true,
+    "shape_passed": true,
+    "index_count_passed": true,
+    "index_order_passed": true,
+    "artifact_id_order_passed": true,
+    "unique_id_passed": true,
+    "finite_passed": true,
+    "normalization_passed": true,
+    "passed": true
+  },
+  "similarity_validation": {
+    "shape_passed": true,
+    "finite_passed": true,
+    "range_passed": true,
+    "symmetry_passed": true,
+    "diagonal_passed": true,
+    "maximum_symmetry_error": 0.0,
+    "maximum_diagonal_error": 8.344650268554688e-07,
+    "passed": true
+  },
+  "similarity_distribution": {
+    "unique_pair_count": 499500,
+    "minimum": 0.7182191014289856,
+    "maximum": 1.0,
+    "mean": 0.8320237994194031,
+    "standard_deviation": 0.03185918182134628,
+    "median": 0.8269964456558228,
+    "percentile_05": 0.789469301700592,
+    "percentile_25": 0.8122949600219727,
+    "percentile_75": 0.8460006713867188,
+    "percentile_95": 0.8907607793807983,
+    "percentile_99": 0.9372904896736145,
+    "negative_count": 0,
+    "above_090_count": 18236,
+    "above_095_count": 2890,
+    "near_identical_count": 784
+  },
+  "neighbor_validation": {
+    "expected_count": 5000,
+    "actual_count": 5000,
+    "self_match_count": 0,
+    "duplicate_pair_count": 0,
+    "passed": true
+  },
+  "overall_passed": true
+}
