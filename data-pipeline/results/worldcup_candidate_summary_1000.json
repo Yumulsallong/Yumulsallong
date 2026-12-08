@@ -1,16 +1,16 @@
 {
   "target_count": 1000,
-  "rule_version": "1.0.0",
+  "rule_version": "1.1.0",
   "image_used": false,
   "target_population_preserved": true,
   "auto_status_counts": {
-    "ELIGIBLE": 678,
+    "ELIGIBLE": 663,
     "EXCLUDED": 123,
-    "REVIEW": 199
+    "REVIEW": 214
   },
   "final_status_counts": {
-    "ELIGIBLE": 678,
-    "REVIEW": 199,
+    "ELIGIBLE": 663,
+    "REVIEW": 214,
     "EXCLUDED": 123
   },
   "manual_override_count": 0,
@@ -18,17 +18,17 @@
     {
       "rule_id": "R00",
       "auto_reason": "텍스트 기반 초기 참가 적합성 기준 충족",
-      "count": 678
+      "count": 663
+    },
+    {
+      "rule_id": "R04",
+      "auto_reason": "파편 또는 유물 일부로서 형태 및 문양 확인 필요",
+      "count": 99
     },
     {
       "rule_id": "R03",
       "auto_reason": "원형 식별이 어려운 일반적인 유물 파편",
       "count": 94
-    },
-    {
-      "rule_id": "R04",
-      "auto_reason": "파편이지만 형태 또는 문양 식별 가능성 있음",
-      "count": 88
     },
     {
       "rule_id": "R06",
@@ -52,8 +52,8 @@
     },
     {
       "rule_id": "R05",
-      "auto_reason": "구체적인 유물 유형 확인 필요",
-      "count": 5
+      "auto_reason": "구체적인 유물 유형 또는 명칭 확인 필요",
+      "count": 9
     }
   ],
   "material_distribution": [
@@ -147,11 +147,11 @@
     },
     {
       "material": "지",
-      "ELIGIBLE": 133,
-      "REVIEW": 15,
+      "ELIGIBLE": 130,
+      "REVIEW": 18,
       "EXCLUDED": 0,
       "total": 148,
-      "eligible_ratio": 89.86
+      "eligible_ratio": 87.84
     },
     {
       "material": "초제",
@@ -171,11 +171,11 @@
     },
     {
       "material": "토제",
-      "ELIGIBLE": 140,
-      "REVIEW": 68,
+      "ELIGIBLE": 129,
+      "REVIEW": 79,
       "EXCLUDED": 68,
       "total": 276,
-      "eligible_ratio": 50.72
+      "eligible_ratio": 46.74
     },
     {
       "material": "피모",
@@ -187,11 +187,11 @@
     },
     {
       "material": "합성재질",
-      "ELIGIBLE": 21,
-      "REVIEW": 5,
+      "ELIGIBLE": 20,
+      "REVIEW": 6,
       "EXCLUDED": 0,
       "total": 26,
-      "eligible_ratio": 80.77
+      "eligible_ratio": 76.92
     },
     {
       "material": "화석",
@@ -229,11 +229,11 @@
     },
     {
       "era": "광복이후",
-      "ELIGIBLE": 149,
-      "REVIEW": 45,
+      "ELIGIBLE": 146,
+      "REVIEW": 48,
       "EXCLUDED": 0,
       "total": 194,
-      "eligible_ratio": 76.8
+      "eligible_ratio": 75.26
     },
     {
       "era": "구석기",
@@ -269,11 +269,11 @@
     },
     {
       "era": "삼국",
-      "ELIGIBLE": 81,
-      "REVIEW": 27,
+      "ELIGIBLE": 78,
+      "REVIEW": 30,
       "EXCLUDED": 10,
       "total": 118,
-      "eligible_ratio": 68.64
+      "eligible_ratio": 66.1
     },
     {
       "era": "시대미상",
@@ -301,19 +301,19 @@
     },
     {
       "era": "원삼국",
-      "ELIGIBLE": 20,
-      "REVIEW": 12,
+      "ELIGIBLE": 16,
+      "REVIEW": 16,
       "EXCLUDED": 3,
       "total": 35,
-      "eligible_ratio": 57.14
+      "eligible_ratio": 45.71
     },
     {
       "era": "일제강점",
-      "ELIGIBLE": 41,
-      "REVIEW": 1,
+      "ELIGIBLE": 40,
+      "REVIEW": 2,
       "EXCLUDED": 29,
       "total": 71,
-      "eligible_ratio": 57.75
+      "eligible_ratio": 56.34
     },
     {
       "era": "조선",
@@ -325,11 +325,11 @@
     },
     {
       "era": "청동기",
-      "ELIGIBLE": 30,
-      "REVIEW": 20,
+      "ELIGIBLE": 26,
+      "REVIEW": 24,
       "EXCLUDED": 8,
       "total": 58,
-      "eligible_ratio": 51.72
+      "eligible_ratio": 44.83
     },
     {
       "era": "초기철기",
@@ -356,8 +356,8 @@
     "row_order_passed": true,
     "status_passed": true,
     "candidate_flag_passed": true,
-    "eligible_count": 678,
-    "eligible_unique_name_count": 441,
+    "eligible_count": 663,
+    "eligible_unique_name_count": 430,
     "max_k": 40,
     "enough_unique_candidates": true,
     "passed": true
