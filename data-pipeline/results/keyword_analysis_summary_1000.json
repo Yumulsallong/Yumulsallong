@@ -1,0 +1,17 @@
+{
+  "target_count": 1000,
+  "actual_count": 1000,
+  "unique_name_count": 617,
+  "total_token_count": 1828,
+  "unique_token_count": 888,
+  "empty_token_count": 0,
+  "single_character_name_count": 15,
+  "ngram_counts": {
+    "2": 1590,
+    "3": 1138,
+    "4": 686
+  },
+  "token_validation_passed": true,
+  "ngram_validation_passed": true,
+  "overall_passed": true
+}
