@@ -1,0 +1,4 @@
+﻿experiment_id,weights,document_count,dimension,zero_vector_count,finite_passed,normalization_passed,shape_passed,passed
+W1,"{'name': 0.6, 'era': 0.1, 'material': 0.15, 'purpose': 0.05, 'description': 0.1}",1000,1920,0,True,True,True,True
+W2,"{'name': 0.4, 'era': 0.1, 'material': 0.15, 'purpose': 0.1, 'description': 0.25}",1000,1920,0,True,True,True,True
+W3,"{'name': 0.25, 'era': 0.1, 'material': 0.15, 'purpose': 0.1, 'description': 0.4}",1000,1920,0,True,True,True,True

@@ -1,0 +1,122 @@
+{
+  "target_count": 1000,
+  "field_embeddings": [
+    {
+      "field": "name",
+      "valid_count": 1000,
+      "missing_count": 0,
+      "unique_value_count": 617,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 7.21,
+      "passed": true
+    },
+    {
+      "field": "era",
+      "valid_count": 898,
+      "missing_count": 102,
+      "unique_value_count": 16,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 0.1,
+      "passed": true
+    },
+    {
+      "field": "material",
+      "valid_count": 969,
+      "missing_count": 31,
+      "unique_value_count": 17,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 0.16,
+      "passed": true
+    },
+    {
+      "field": "purpose",
+      "valid_count": 794,
+      "missing_count": 206,
+      "unique_value_count": 12,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 0.09,
+      "passed": true
+    },
+    {
+      "field": "description",
+      "valid_count": 754,
+      "missing_count": 246,
+      "unique_value_count": 710,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 27.39,
+      "passed": true
+    }
+  ],
+  "name_embedding_validation": {
+    "minimum_similarity": 0.9999998211860657,
+    "average_similarity": 1.0,
+    "passed": true
+  },
+  "weighted_experiments": [
+    {
+      "experiment_id": "W1",
+      "weights": {
+        "name": 0.6,
+        "era": 0.1,
+        "material": 0.15,
+        "purpose": 0.05,
+        "description": 0.1
+      },
+      "document_count": 1000,
+      "dimension": 1920,
+      "zero_vector_count": 0,
+      "finite_passed": true,
+      "normalization_passed": true,
+      "shape_passed": true,
+      "passed": true
+    },
+    {
+      "experiment_id": "W2",
+      "weights": {
+        "name": 0.4,
+        "era": 0.1,
+        "material": 0.15,
+        "purpose": 0.1,
+        "description": 0.25
+      },
+      "document_count": 1000,
+      "dimension": 1920,
+      "zero_vector_count": 0,
+      "finite_passed": true,
+      "normalization_passed": true,
+      "shape_passed": true,
+      "passed": true
+    },
+    {
+      "experiment_id": "W3",
+      "weights": {
+        "name": 0.25,
+        "era": 0.1,
+        "material": 0.15,
+        "purpose": 0.1,
+        "description": 0.4
+      },
+      "document_count": 1000,
+      "dimension": 1920,
+      "zero_vector_count": 0,
+      "finite_passed": true,
+      "normalization_passed": true,
+      "shape_passed": true,
+      "passed": true
+    }
+  ],
+  "selection_weight_validation": {
+    "total_artifacts": 1000,
+    "unique_names": 617,
+    "max_name_frequency": 15,
+    "uniform_weight_sum": 1.0000000000000004,
+    "sqrt_inverse_weight_sum": 0.9999999999999998,
+    "inverse_weight_sum": 1.0,
+    "uniform_passed": true,
+    "sqrt_inverse_passed": true,
+    "inverse_passed": true,
+    "group_balance_passed": true,
+    "passed": true
+  },
+  "overall_passed": true
+}
