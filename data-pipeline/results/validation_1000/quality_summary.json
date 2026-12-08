@@ -1,0 +1,43 @@
+{
+  "integrity": {
+    "target_count": 1000,
+    "actual_count": 1000,
+    "unique_id_count": 1000,
+    "duplicate_id_count": 0,
+    "missing_id_count": 0,
+    "invalid_nationality_count": 0,
+    "image_field_count": 0,
+    "passed": true
+  },
+  "material_validation_passed": true,
+  "name_quality": {
+    "total_count": 1000,
+    "valid_name_count": 1000,
+    "missing_name_count": 0,
+    "missing_name_ratio": 0.0,
+    "unique_name_count": 617,
+    "duplicate_name_count": 383,
+    "duplicate_name_ratio": 38.3
+  },
+  "era_diversity": {
+    "total_categories": 23,
+    "observed_categories": 17,
+    "coverage_ratio": 73.913,
+    "missing_count": 0,
+    "unmapped_count": 40
+  },
+  "purpose_diversity": {
+    "total_categories": 14,
+    "observed_categories": 13,
+    "coverage_ratio": 92.8571,
+    "missing_count": 161,
+    "unmapped_count": 1
+  },
+  "museum_diversity": {
+    "unique_museum_count": 75,
+    "missing_museum_count": 0,
+    "top1_museum_ratio": 10.1,
+    "top5_museum_ratio": 33.4
+  },
+  "overall_passed": true
+}
