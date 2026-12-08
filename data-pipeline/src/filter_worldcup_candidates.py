@@ -19,7 +19,7 @@ VALID_STATUSES = {
     "EXCLUDED",
 }
 
-RULE_VERSION = "1.0.0"
+RULE_VERSION = "1.1.0"
 
 # 유물의 원래 형태를 식별하기 어려운 일반적인 파편 명칭
 GENERIC_FRAGMENT_PATTERN = re.compile(
@@ -65,6 +65,13 @@ GENERIC_NAMES = {
     "미상",
     "불명",
     "스티커",
+    "청년",
+    "靑年",
+    "青年",
+    "비디오테이프",
+    "비디오카세트",
+    "녹음테이프",
+    "VHS",
 }
 
 REVIEW_MATERIALS = {
@@ -159,12 +166,14 @@ def classify_candidate(artifact):
 
     # R04. 구체적인 명칭이 있는 파편
     # 문양이나 형태를 식별할 수 있으므로 별도 검토
+    # R04. 구체적인 명칭 또는 부위 정보가 있는 파편
     specific_fragment = (
         "조각" in name_key
         or "파편" in name_key
         or re.search(
-            r"(?:구연부|저부|동체부|기와|"
-            r"막새|토기|칠기|직물|자기|"
+            r"(?:구연부|구연|저부|동체부|동체|"
+            r"몸체|몸통|손잡이|굽|대각|바닥|"
+            r"기와|막새|토기|칠기|직물|자기|"
             r"바리|호|발|완|대접|접시)"
             r"편(?:$|[()])",
             name_key
@@ -173,27 +182,47 @@ def classify_candidate(artifact):
             r"片(?:$|[()])",
             name_key
         ) is not None
+        or re.search(
+            r"(?:토기|도기|도자기|자기|"
+            r"기와|목기|칠기)"
+            r".*?(?:구연부|저부|동체부|몸통|"
+            r"굽|대각|손잡이|바닥)"
+            r"(?:$|[()])",
+            name_key
+        ) is not None
     )
 
     if specific_fragment:
         return (
             "REVIEW",
             "R04",
-            "파편이지만 형태 또는 문양 식별 가능성 있음",
+            "파편 또는 유물 일부로서 형태 및 문양 확인 필요",
         )
 
     # R05. 유형을 알기 어려운 명칭
+    # 일반 명칭 뒤에 붙은 관리 번호 제거
+    base_name = re.sub(
+        r"\(?\d+(?:[-./]\d+)*\)?$",
+        "",
+        name_key,
+    ).strip()
+
     if (
         name_key in GENERIC_NAMES
+        or base_name in GENERIC_NAMES
         or name_key.startswith(
             ("불명", "미상", "용도불명")
         )
-        or name_key in {"조각", "편", "파편"}
+        or name_key in {
+            "조각",
+            "편",
+            "파편",
+        }
     ):
         return (
             "REVIEW",
             "R05",
-            "구체적인 유물 유형 확인 필요",
+            "구체적인 유물 유형 또는 명칭 확인 필요",
         )
 
     # R06. 자연사 자료 및 가공 여부 검토
