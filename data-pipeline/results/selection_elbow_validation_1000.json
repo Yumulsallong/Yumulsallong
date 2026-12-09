@@ -1,0 +1,25 @@
+{
+  "target_count": 1000,
+  "coverage_metric": "adjusted_inverse_coverage",
+  "experiment_ids": [
+    "STRICT_S1_INV",
+    "STRICT_S3_SQRT",
+    "STRICT_S3_INV"
+  ],
+  "analysis_limits": [
+    24,
+    32,
+    40
+  ],
+  "reference_k": 40,
+  "elbow_experiment_count": 9,
+  "validation": {
+    "STRICT_S1_INV": true,
+    "STRICT_S3_SQRT": true,
+    "STRICT_S3_INV": true,
+    "elbow_experiment_count_passed": true,
+    "elbow_points_count_passed": true,
+    "gain_curve_count_passed": true
+  },
+  "overall_passed": true
+}
