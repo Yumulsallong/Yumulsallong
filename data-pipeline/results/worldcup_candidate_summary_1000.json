@@ -9,11 +9,11 @@
     "REVIEW": 214
   },
   "final_status_counts": {
-    "ELIGIBLE": 663,
-    "REVIEW": 214,
-    "EXCLUDED": 123
+    "ELIGIBLE": 669,
+    "REVIEW": 200,
+    "EXCLUDED": 131
   },
-  "manual_override_count": 0,
+  "manual_override_count": 23,
   "rule_counts": [
     {
       "rule_id": "R00",
@@ -75,11 +75,11 @@
     },
     {
       "material": "광물",
-      "ELIGIBLE": 0,
-      "REVIEW": 20,
+      "ELIGIBLE": 1,
+      "REVIEW": 19,
       "EXCLUDED": 0,
       "total": 20,
-      "eligible_ratio": 0.0
+      "eligible_ratio": 5.0
     },
     {
       "material": "금속",
@@ -91,11 +91,11 @@
     },
     {
       "material": "기타",
-      "ELIGIBLE": 5,
-      "REVIEW": 26,
-      "EXCLUDED": 0,
+      "ELIGIBLE": 6,
+      "REVIEW": 24,
+      "EXCLUDED": 1,
       "total": 31,
-      "eligible_ratio": 16.13
+      "eligible_ratio": 19.35
     },
     {
       "material": "나무",
@@ -124,8 +124,8 @@
     {
       "material": "석",
       "ELIGIBLE": 54,
-      "REVIEW": 9,
-      "EXCLUDED": 0,
+      "REVIEW": 8,
+      "EXCLUDED": 1,
       "total": 63,
       "eligible_ratio": 85.71
     },
@@ -147,11 +147,11 @@
     },
     {
       "material": "지",
-      "ELIGIBLE": 130,
-      "REVIEW": 18,
+      "ELIGIBLE": 132,
+      "REVIEW": 16,
       "EXCLUDED": 0,
       "total": 148,
-      "eligible_ratio": 87.84
+      "eligible_ratio": 89.19
     },
     {
       "material": "초제",
@@ -171,11 +171,11 @@
     },
     {
       "material": "토제",
-      "ELIGIBLE": 129,
-      "REVIEW": 79,
-      "EXCLUDED": 68,
+      "ELIGIBLE": 131,
+      "REVIEW": 73,
+      "EXCLUDED": 72,
       "total": 276,
-      "eligible_ratio": 46.74
+      "eligible_ratio": 47.46
     },
     {
       "material": "피모",
@@ -196,8 +196,8 @@
     {
       "material": "화석",
       "ELIGIBLE": 0,
-      "REVIEW": 20,
-      "EXCLUDED": 0,
+      "REVIEW": 18,
+      "EXCLUDED": 2,
       "total": 20,
       "eligible_ratio": 0.0
     }
@@ -229,11 +229,11 @@
     },
     {
       "era": "광복이후",
-      "ELIGIBLE": 146,
-      "REVIEW": 48,
-      "EXCLUDED": 0,
+      "ELIGIBLE": 149,
+      "REVIEW": 43,
+      "EXCLUDED": 2,
       "total": 194,
-      "eligible_ratio": 75.26
+      "eligible_ratio": 76.8
     },
     {
       "era": "구석기",
@@ -269,17 +269,17 @@
     },
     {
       "era": "삼국",
-      "ELIGIBLE": 78,
-      "REVIEW": 30,
-      "EXCLUDED": 10,
+      "ELIGIBLE": 80,
+      "REVIEW": 27,
+      "EXCLUDED": 11,
       "total": 118,
-      "eligible_ratio": 66.1
+      "eligible_ratio": 67.8
     },
     {
       "era": "시대미상",
       "ELIGIBLE": 31,
-      "REVIEW": 29,
-      "EXCLUDED": 2,
+      "REVIEW": 28,
+      "EXCLUDED": 3,
       "total": 62,
       "eligible_ratio": 50.0
     },
@@ -302,18 +302,18 @@
     {
       "era": "원삼국",
       "ELIGIBLE": 16,
-      "REVIEW": 16,
-      "EXCLUDED": 3,
+      "REVIEW": 15,
+      "EXCLUDED": 4,
       "total": 35,
       "eligible_ratio": 45.71
     },
     {
       "era": "일제강점",
-      "ELIGIBLE": 40,
-      "REVIEW": 2,
+      "ELIGIBLE": 41,
+      "REVIEW": 1,
       "EXCLUDED": 29,
       "total": 71,
-      "eligible_ratio": 56.34
+      "eligible_ratio": 57.75
     },
     {
       "era": "조선",
@@ -326,8 +326,8 @@
     {
       "era": "청동기",
       "ELIGIBLE": 26,
-      "REVIEW": 24,
-      "EXCLUDED": 8,
+      "REVIEW": 22,
+      "EXCLUDED": 10,
       "total": 58,
       "eligible_ratio": 44.83
     },
@@ -342,8 +342,8 @@
     {
       "era": "통일신라",
       "ELIGIBLE": 25,
-      "REVIEW": 11,
-      "EXCLUDED": 9,
+      "REVIEW": 10,
+      "EXCLUDED": 10,
       "total": 45,
       "eligible_ratio": 55.56
     }
@@ -356,8 +356,8 @@
     "row_order_passed": true,
     "status_passed": true,
     "candidate_flag_passed": true,
-    "eligible_count": 663,
-    "eligible_unique_name_count": 430,
+    "eligible_count": 669,
+    "eligible_unique_name_count": 436,
     "max_k": 40,
     "enough_unique_candidates": true,
     "passed": true
