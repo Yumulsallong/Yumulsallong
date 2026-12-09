@@ -1,0 +1,54 @@
+{
+  "target_count": 1000,
+  "reference_k": 40,
+  "experiment_ids": [
+    "STRICT_S1_INV",
+    "STRICT_S3_SQRT",
+    "STRICT_S3_INV"
+  ],
+  "comparison_count": 117,
+  "candidate_k_values": [
+    8,
+    10,
+    11,
+    16,
+    22,
+    24,
+    29,
+    30,
+    32,
+    40
+  ],
+  "primary_candidate_count": 30,
+  "pareto_count": 104,
+  "pareto_maximize_columns": [
+    "adjusted_inverse_coverage",
+    "high_similarity_coverage",
+    "pairwise_diversity"
+  ],
+  "pareto_minimize_columns": [
+    "worldcup_match_count"
+  ],
+  "candidate_reasons": {
+    "8": "DEFAULT_COMPARISON|ELBOW_STRICT_S1_INV_RANGE_24|ELBOW_STRICT_S3_INV_RANGE_24|ELBOW_STRICT_S3_SQRT_RANGE_24",
+    "10": "DEFAULT_COMPARISON|ELBOW_STRICT_S1_INV_RANGE_32|ELBOW_STRICT_S1_INV_RANGE_40|ELBOW_STRICT_S3_INV_RANGE_32|ELBOW_STRICT_S3_INV_RANGE_40|ELBOW_STRICT_S3_SQRT_RANGE_32",
+    "11": "ELBOW_STRICT_S3_SQRT_RANGE_40",
+    "16": "DEFAULT_COMPARISON",
+    "22": "GAIN80_STRICT_S1_INV|GAIN80_STRICT_S3_INV|GAIN80_STRICT_S3_SQRT",
+    "24": "DEFAULT_COMPARISON",
+    "29": "GAIN90_STRICT_S3_SQRT",
+    "30": "GAIN90_STRICT_S1_INV|GAIN90_STRICT_S3_INV",
+    "32": "DEFAULT_COMPARISON",
+    "40": "DEFAULT_COMPARISON"
+  },
+  "validation": {
+    "input_passed": true,
+    "comparison_count_passed": true,
+    "duplicate_passed": true,
+    "candidate_count_passed": true,
+    "pareto_nonempty_passed": true,
+    "match_count_passed": true,
+    "candidate_eligibility_passed": true
+  },
+  "overall_passed": true
+}
