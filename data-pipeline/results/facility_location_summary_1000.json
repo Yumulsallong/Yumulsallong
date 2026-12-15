@@ -1,0 +1,120 @@
+{
+  "target_count": 1000,
+  "unique_name_count": 617,
+  "model_id": "E_B",
+  "max_k": 40,
+  "random_trials": 100,
+  "random_seed": 42,
+  "random_sampling": "uniform_unique_name_groups",
+  "experiment_count": 9,
+  "candidate_policy": "one_per_normalized_name",
+  "thresholds": {
+    "minimum": 0.7182191014289856,
+    "percentile_75": 0.8460006713867188,
+    "percentile_95": 0.8907607793807983
+  },
+  "linear_scaling_comparison": {
+    "U": {
+      "same_selection_order": true,
+      "same_selected_set": true,
+      "overlap_count": 40
+    },
+    "SQRT": {
+      "same_selection_order": true,
+      "same_selected_set": true,
+      "overlap_count": 40
+    },
+    "INV": {
+      "same_selection_order": true,
+      "same_selected_set": true,
+      "overlap_count": 40
+    }
+  },
+  "experiment_validations": {
+    "S1_U": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S1_SQRT": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S1_INV": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S2_U": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S2_SQRT": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S2_INV": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S3_U": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S3_SQRT": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    },
+    "S3_INV": {
+      "selection_count_passed": true,
+      "unique_index_passed": true,
+      "unique_name_passed": true,
+      "score_range_passed": true,
+      "monotonic_passed": true,
+      "diminishing_returns_passed": true,
+      "passed": true
+    }
+  },
+  "expected_output_rows": 360,
+  "curve_count": 360,
+  "selection_count": 360,
+  "overall_passed": true
+}
