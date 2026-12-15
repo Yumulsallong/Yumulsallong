@@ -1,0 +1,83 @@
+{
+  "analysis_version": "V2",
+  "source": "EMUSEUM",
+  "nationality_code": "PS06001",
+  "started_at": "2026-12-15T17:22:27.106751+00:00",
+  "finished_at": "2026-12-15T17:23:14.272293+00:00",
+  "population": {
+    "start_count": 2785767,
+    "end_count": 2785767,
+    "count_change": 0,
+    "count_consistent": true
+  },
+  "request_statistics": {
+    "client_invocation_count": 60,
+    "retry_count": 0,
+    "successful_invocation_count": 60,
+    "failed_invocation_count": 0,
+    "stopped": false
+  },
+  "categories": [
+    {
+      "category": "시대",
+      "code_fetch_passed": true,
+      "expected_count": 23,
+      "actual_count": 23,
+      "unique_code_count": 23,
+      "success_count": 23,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "successful_count_sum": 2719586,
+      "complete": true,
+      "count_range_passed": true,
+      "population_count_difference": 66181,
+      "classified_count_sum_ratio": 97.6243,
+      "error": "",
+      "passed": true
+    },
+    {
+      "category": "재질",
+      "code_fetch_passed": true,
+      "expected_count": 18,
+      "actual_count": 18,
+      "unique_code_count": 18,
+      "success_count": 18,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "successful_count_sum": 2774498,
+      "complete": true,
+      "count_range_passed": true,
+      "population_count_difference": 11269,
+      "classified_count_sum_ratio": 99.5955,
+      "error": "",
+      "passed": true
+    },
+    {
+      "category": "용도",
+      "code_fetch_passed": true,
+      "expected_count": 14,
+      "actual_count": 14,
+      "unique_code_count": 14,
+      "success_count": 14,
+      "failed_count": 0,
+      "skipped_count": 0,
+      "successful_count_sum": 2396383,
+      "complete": true,
+      "count_range_passed": true,
+      "population_count_difference": 389384,
+      "classified_count_sum_ratio": 86.0224,
+      "error": "",
+      "passed": true
+    }
+  ],
+  "validation": {
+    "category_count": 3,
+    "total_class_count": 55,
+    "success_count": 55,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "all_categories_passed": true,
+    "population_count_consistent": true,
+    "overall_passed": true
+  }
+}
