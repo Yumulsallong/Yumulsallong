@@ -1,0 +1,68 @@
+{
+  "analysis": "V2_STAGE_SAMPLING_PLAN",
+  "sampling_method": "HYBRID_10",
+  "minimum_guarantee": 10,
+  "initial_target": 500,
+  "first_expansion_target": 1000,
+  "maximum_planned_target": 3000,
+  "random_seed": 42,
+  "reference_population": {
+    "start_count": 2788102,
+    "end_count": 2788102,
+    "count_consistent": true
+  },
+  "reference_finished_at": "2026-12-21T08:36:25.416664+00:00",
+  "reference_material_count_sum": 2776830,
+  "stage_count": 5,
+  "stages": [
+    {
+      "stage": 1,
+      "target": 500,
+      "additional_total": 500,
+      "min_allocation": 10,
+      "max_allocation": 138,
+      "tv_distance": 0.221376,
+      "status": "PLANNED"
+    },
+    {
+      "stage": 2,
+      "target": 1000,
+      "additional_total": 500,
+      "min_allocation": 10,
+      "max_allocation": 338,
+      "tv_distance": 0.111376,
+      "status": "PLANNED"
+    },
+    {
+      "stage": 3,
+      "target": 1500,
+      "additional_total": 500,
+      "min_allocation": 10,
+      "max_allocation": 538,
+      "tv_distance": 0.07271,
+      "status": "PLANNED"
+    },
+    {
+      "stage": 4,
+      "target": 2000,
+      "additional_total": 500,
+      "min_allocation": 10,
+      "max_allocation": 738,
+      "tv_distance": 0.054876,
+      "status": "PLANNED"
+    },
+    {
+      "stage": 5,
+      "target": 3000,
+      "additional_total": 1000,
+      "min_allocation": 10,
+      "max_allocation": 1138,
+      "tv_distance": 0.03671,
+      "status": "PLANNED"
+    }
+  ],
+  "plan_row_count": 90,
+  "live_population_checked": false,
+  "collection_started": false,
+  "overall_passed": true
+}
