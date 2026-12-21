@@ -1,0 +1,6 @@
+﻿field,valid_count,missing_count,unique_value_count,embedding_dimension,elapsed_seconds,passed
+name,500,0,437,384,9.71,True
+era,439,61,19,384,0.17,True
+material,484,16,17,384,0.2,True
+purpose,394,106,12,384,0.22,True
+description,357,143,356,384,38.44,True
