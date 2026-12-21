@@ -1,0 +1,91 @@
+{
+  "analysis": "V2_CROSS_DISTRIBUTION_PROBE",
+  "population": {
+    "archived_count": 2785767,
+    "start_count": 2788102,
+    "end_count": 2788102,
+    "count_consistent": true,
+    "changed_since_distribution": true
+  },
+  "selected_classes": {
+    "era": [
+      {
+        "category": "era",
+        "code": "PS06001018",
+        "name": "조선",
+        "count": 571364
+      },
+      {
+        "category": "era",
+        "code": "PS06001002",
+        "name": "중석기",
+        "count": 52
+      }
+    ],
+    "material": [
+      {
+        "category": "material",
+        "code": "PS08002",
+        "name": "토제",
+        "count": 1110362
+      },
+      {
+        "category": "material",
+        "code": "PS08015",
+        "name": "고무",
+        "count": 216
+      }
+    ],
+    "purpose": [
+      {
+        "category": "purpose",
+        "code": "PS09002",
+        "name": "식",
+        "count": 987694
+      },
+      {
+        "category": "purpose",
+        "code": "PS09012",
+        "name": "과학기술",
+        "count": 488
+      }
+    ]
+  },
+  "pair_types": [
+    {
+      "pair_type": "era_material",
+      "expected_count": 4,
+      "actual_count": 4,
+      "success_count": 4,
+      "positive_count": 3,
+      "strict_intersection_count": 3,
+      "status": "PASS",
+      "passed": true
+    },
+    {
+      "pair_type": "material_purpose",
+      "expected_count": 4,
+      "actual_count": 4,
+      "success_count": 4,
+      "positive_count": 3,
+      "strict_intersection_count": 3,
+      "status": "PASS",
+      "passed": true
+    }
+  ],
+  "request_statistics": {
+    "client_invocation_count": 16,
+    "retry_count": 0,
+    "successful_invocation_count": 16,
+    "failed_invocation_count": 0,
+    "stopped": false
+  },
+  "validation": {
+    "expected_query_count": 16,
+    "actual_query_count": 16,
+    "marginal_passed": true,
+    "pair_passed": true,
+    "population_consistent": true,
+    "overall_passed": true
+  }
+}
