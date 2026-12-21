@@ -1,0 +1,15 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "target_count": 500,
+  "collected_count": 500,
+  "new_count": 109,
+  "planned_pages": 497,
+  "completed_pages": 497,
+  "api_client_invocations": 127,
+  "max_calls_this_run": 150,
+  "end_population_verified": true,
+  "status": "COMPLETE",
+  "error": "",
+  "output_file": "/Users/jinjiwon/Yumulsallong/data-pipeline/data/raw/v2/collection/20261221T163735524128Z/artifacts_500.jsonl",
+  "overall_passed": true
+}
