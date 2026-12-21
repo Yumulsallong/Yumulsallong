@@ -1,0 +1,88 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "source_data_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "candidate_audit_sha256": "48520b9217e27b6a25d057d67f5d43af9502cd58e9d9a7385eaff046cb453a35",
+  "ngram_sizes": [
+    2,
+    3,
+    4
+  ],
+  "tokenization": "Unicode alphanumeric tokens; casefold; within-token character ngrams",
+  "scopes": {
+    "ALL": {
+      "document_count": 500,
+      "unique_name_count": 437,
+      "duplicate_name_excess_count": 63,
+      "empty_token_count": 0,
+      "single_character_name_count": 5,
+      "numeric_only_token_occurrences": 13,
+      "token_stats": {
+        "total_occurrences": 965,
+        "unique_term_count": 691,
+        "documents_with_features": 500,
+        "passed": true
+      },
+      "ngram_stats": {
+        "2": {
+          "total_occurrences": 1981,
+          "unique_term_count": 1269,
+          "documents_with_features": 494,
+          "passed": true
+        },
+        "3": {
+          "total_occurrences": 1092,
+          "unique_term_count": 868,
+          "documents_with_features": 387,
+          "passed": true
+        },
+        "4": {
+          "total_occurrences": 548,
+          "unique_term_count": 482,
+          "documents_with_features": 229,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "ELIGIBLE": {
+      "document_count": 301,
+      "unique_name_count": 272,
+      "duplicate_name_excess_count": 29,
+      "empty_token_count": 0,
+      "single_character_name_count": 4,
+      "numeric_only_token_occurrences": 11,
+      "token_stats": {
+        "total_occurrences": 514,
+        "unique_term_count": 428,
+        "documents_with_features": 301,
+        "passed": true
+      },
+      "ngram_stats": {
+        "2": {
+          "total_occurrences": 1060,
+          "unique_term_count": 800,
+          "documents_with_features": 296,
+          "passed": true
+        },
+        "3": {
+          "total_occurrences": 584,
+          "unique_term_count": 514,
+          "documents_with_features": 220,
+          "passed": true
+        },
+        "4": {
+          "total_occurrences": 290,
+          "unique_term_count": 271,
+          "documents_with_features": 122,
+          "passed": true
+        }
+      },
+      "passed": true
+    }
+  },
+  "overall_passed": true,
+  "output_sha256": {
+    "name_token_frequency_500.csv": "2e5bd4d0215f72e142013a28aa266f045bb8f2bf22a92645efc66a2dd06deda8",
+    "name_ngram_frequency_500.csv": "f15da3e6f9f5eb600df4de2da813ebc9929a16823de48455caa09ad57ad072f8"
+  }
+}
