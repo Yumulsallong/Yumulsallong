@@ -1,0 +1,418 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "rules_version": "V2_TEXT_CANDIDATE_1",
+  "source_data_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "overrides_sha256": "7c89cda0a56524a95ee0f4b35c9e43f0e77e25545755b28108006f9ad7aee79d",
+  "target_count": 500,
+  "worldcup_k": 8,
+  "auto_counts": {
+    "ELIGIBLE": 301,
+    "REVIEW": 156,
+    "EXCLUDED": 43
+  },
+  "final_counts": {
+    "ELIGIBLE": 301,
+    "REVIEW": 156,
+    "EXCLUDED": 43
+  },
+  "rule_counts": {
+    "R00": 301,
+    "R04": 93,
+    "R05": 5,
+    "R03": 32,
+    "R02": 11,
+    "R08": 12,
+    "R06": 31,
+    "R07": 15
+  },
+  "manual_override_count": 0,
+  "eligible_unique_name_count": 272,
+  "enough_unique_names": true,
+  "unresolved_review_count": 156,
+  "image_validation_completed": false,
+  "material_distribution": [
+    {
+      "name": "고무",
+      "ELIGIBLE": 10,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 10
+    },
+    {
+      "name": "골각패갑",
+      "ELIGIBLE": 11,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 11
+    },
+    {
+      "name": "광물",
+      "ELIGIBLE": 0,
+      "REVIEW": 10,
+      "EXCLUDED": 0,
+      "total": 10
+    },
+    {
+      "name": "금속",
+      "ELIGIBLE": 34,
+      "REVIEW": 9,
+      "EXCLUDED": 0,
+      "total": 43
+    },
+    {
+      "name": "기타",
+      "ELIGIBLE": 0,
+      "REVIEW": 16,
+      "EXCLUDED": 0,
+      "total": 16
+    },
+    {
+      "name": "나무",
+      "ELIGIBLE": 20,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 20
+    },
+    {
+      "name": "도자기",
+      "ELIGIBLE": 29,
+      "REVIEW": 19,
+      "EXCLUDED": 1,
+      "total": 49
+    },
+    {
+      "name": "사직",
+      "ELIGIBLE": 16,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 16
+    },
+    {
+      "name": "석",
+      "ELIGIBLE": 24,
+      "REVIEW": 8,
+      "EXCLUDED": 0,
+      "total": 32
+    },
+    {
+      "name": "유리/보석",
+      "ELIGIBLE": 4,
+      "REVIEW": 2,
+      "EXCLUDED": 11,
+      "total": 17
+    },
+    {
+      "name": "종자",
+      "ELIGIBLE": 0,
+      "REVIEW": 10,
+      "EXCLUDED": 0,
+      "total": 10
+    },
+    {
+      "name": "지",
+      "ELIGIBLE": 67,
+      "REVIEW": 7,
+      "EXCLUDED": 0,
+      "total": 74
+    },
+    {
+      "name": "초제",
+      "ELIGIBLE": 11,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 11
+    },
+    {
+      "name": "칠기",
+      "ELIGIBLE": 4,
+      "REVIEW": 1,
+      "EXCLUDED": 5,
+      "total": 10
+    },
+    {
+      "name": "토제",
+      "ELIGIBLE": 51,
+      "REVIEW": 61,
+      "EXCLUDED": 26,
+      "total": 138
+    },
+    {
+      "name": "피모",
+      "ELIGIBLE": 10,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 10
+    },
+    {
+      "name": "합성재질",
+      "ELIGIBLE": 10,
+      "REVIEW": 3,
+      "EXCLUDED": 0,
+      "total": 13
+    },
+    {
+      "name": "화석",
+      "ELIGIBLE": 0,
+      "REVIEW": 10,
+      "EXCLUDED": 0,
+      "total": 10
+    }
+  ],
+  "era_distribution": [
+    {
+      "name": "(미상)",
+      "ELIGIBLE": 13,
+      "REVIEW": 9,
+      "EXCLUDED": 0,
+      "total": 22
+    },
+    {
+      "name": "2000년 이후",
+      "ELIGIBLE": 8,
+      "REVIEW": 9,
+      "EXCLUDED": 0,
+      "total": 17
+    },
+    {
+      "name": "가야",
+      "ELIGIBLE": 1,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 1
+    },
+    {
+      "name": "고려",
+      "ELIGIBLE": 15,
+      "REVIEW": 16,
+      "EXCLUDED": 7,
+      "total": 38
+    },
+    {
+      "name": "광복이후",
+      "ELIGIBLE": 77,
+      "REVIEW": 14,
+      "EXCLUDED": 0,
+      "total": 91
+    },
+    {
+      "name": "구석기",
+      "ELIGIBLE": 7,
+      "REVIEW": 1,
+      "EXCLUDED": 0,
+      "total": 8
+    },
+    {
+      "name": "낙랑",
+      "ELIGIBLE": 1,
+      "REVIEW": 1,
+      "EXCLUDED": 4,
+      "total": 6
+    },
+    {
+      "name": "대한제국",
+      "ELIGIBLE": 5,
+      "REVIEW": 1,
+      "EXCLUDED": 0,
+      "total": 6
+    },
+    {
+      "name": "라말여초",
+      "ELIGIBLE": 0,
+      "REVIEW": 1,
+      "EXCLUDED": 1,
+      "total": 2
+    },
+    {
+      "name": "려말선초",
+      "ELIGIBLE": 2,
+      "REVIEW": 1,
+      "EXCLUDED": 0,
+      "total": 3
+    },
+    {
+      "name": "백제",
+      "ELIGIBLE": 2,
+      "REVIEW": 0,
+      "EXCLUDED": 1,
+      "total": 3
+    },
+    {
+      "name": "삼국",
+      "ELIGIBLE": 32,
+      "REVIEW": 21,
+      "EXCLUDED": 5,
+      "total": 58
+    },
+    {
+      "name": "시대미상",
+      "ELIGIBLE": 18,
+      "REVIEW": 19,
+      "EXCLUDED": 2,
+      "total": 39
+    },
+    {
+      "name": "신라",
+      "ELIGIBLE": 5,
+      "REVIEW": 1,
+      "EXCLUDED": 1,
+      "total": 7
+    },
+    {
+      "name": "신석기",
+      "ELIGIBLE": 3,
+      "REVIEW": 3,
+      "EXCLUDED": 1,
+      "total": 7
+    },
+    {
+      "name": "원삼국",
+      "ELIGIBLE": 4,
+      "REVIEW": 5,
+      "EXCLUDED": 1,
+      "total": 10
+    },
+    {
+      "name": "일제강점",
+      "ELIGIBLE": 15,
+      "REVIEW": 5,
+      "EXCLUDED": 11,
+      "total": 31
+    },
+    {
+      "name": "조선",
+      "ELIGIBLE": 72,
+      "REVIEW": 19,
+      "EXCLUDED": 2,
+      "total": 93
+    },
+    {
+      "name": "청동기",
+      "ELIGIBLE": 11,
+      "REVIEW": 14,
+      "EXCLUDED": 1,
+      "total": 26
+    },
+    {
+      "name": "초기철기",
+      "ELIGIBLE": 1,
+      "REVIEW": 7,
+      "EXCLUDED": 2,
+      "total": 10
+    },
+    {
+      "name": "통일신라",
+      "ELIGIBLE": 9,
+      "REVIEW": 9,
+      "EXCLUDED": 4,
+      "total": 22
+    }
+  ],
+  "purpose_distribution": [
+    {
+      "name": "(미상)",
+      "ELIGIBLE": 49,
+      "REVIEW": 35,
+      "EXCLUDED": 2,
+      "total": 86
+    },
+    {
+      "name": "교통/통신",
+      "ELIGIBLE": 10,
+      "REVIEW": 1,
+      "EXCLUDED": 0,
+      "total": 11
+    },
+    {
+      "name": "군사",
+      "ELIGIBLE": 11,
+      "REVIEW": 3,
+      "EXCLUDED": 0,
+      "total": 14
+    },
+    {
+      "name": "기타자료",
+      "ELIGIBLE": 3,
+      "REVIEW": 12,
+      "EXCLUDED": 5,
+      "total": 20
+    },
+    {
+      "name": "문화예술",
+      "ELIGIBLE": 16,
+      "REVIEW": 7,
+      "EXCLUDED": 0,
+      "total": 23
+    },
+    {
+      "name": "미디어",
+      "ELIGIBLE": 0,
+      "REVIEW": 13,
+      "EXCLUDED": 11,
+      "total": 24
+    },
+    {
+      "name": "보건의료",
+      "ELIGIBLE": 1,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 1
+    },
+    {
+      "name": "사회생활",
+      "ELIGIBLE": 45,
+      "REVIEW": 4,
+      "EXCLUDED": 0,
+      "total": 49
+    },
+    {
+      "name": "산업/생업",
+      "ELIGIBLE": 44,
+      "REVIEW": 7,
+      "EXCLUDED": 0,
+      "total": 51
+    },
+    {
+      "name": "식",
+      "ELIGIBLE": 64,
+      "REVIEW": 59,
+      "EXCLUDED": 13,
+      "total": 136
+    },
+    {
+      "name": "의",
+      "ELIGIBLE": 26,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 26
+    },
+    {
+      "name": "전통과학",
+      "ELIGIBLE": 2,
+      "REVIEW": 2,
+      "EXCLUDED": 0,
+      "total": 4
+    },
+    {
+      "name": "종교신앙",
+      "ELIGIBLE": 4,
+      "REVIEW": 0,
+      "EXCLUDED": 0,
+      "total": 4
+    },
+    {
+      "name": "주",
+      "ELIGIBLE": 26,
+      "REVIEW": 13,
+      "EXCLUDED": 12,
+      "total": 51
+    }
+  ],
+  "validation": {
+    "audit_count": 500,
+    "unique_id_count": 500,
+    "same_id_order": true,
+    "valid_status": true,
+    "candidate_flag_passed": true,
+    "passed": true
+  }
+}
