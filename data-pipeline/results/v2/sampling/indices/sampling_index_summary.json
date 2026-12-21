@@ -1,0 +1,50 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "method": "HYBRID_10",
+  "sampling_mode": "NESTED_STRATIFIED_POSITION_SAMPLING",
+  "random_seed": 42,
+  "python_version": "3.14.6",
+  "source_plan_sha256": "fa35ab9fe861f9997620cf79a7dc8f9fe8925d18d63e883b7e2f37ade24776ba",
+  "source_summary_sha256": "e885b2d7ec19ae91cf98e993463499c10746c992156a85ebf807e4948ab12a6e",
+  "indices_sha256": "b2b516fadb26747fe6bf6bdcd9b1d37e1f0ede339605155e55ea98e73c8ca6c4",
+  "page_requests_sha256": "3ef9694c2bf5a209b2d2d640f9956cae4af4de9bc1d4078827b791b1121facaf",
+  "index_count": 3000,
+  "unique_sample_key_count": 3000,
+  "page_request_count": 2995,
+  "stages": [
+    {
+      "stage": 1,
+      "target": 500,
+      "additional_samples": 500,
+      "planned_page_requests": 497
+    },
+    {
+      "stage": 2,
+      "target": 1000,
+      "additional_samples": 500,
+      "planned_page_requests": 500
+    },
+    {
+      "stage": 3,
+      "target": 1500,
+      "additional_samples": 500,
+      "planned_page_requests": 500
+    },
+    {
+      "stage": 4,
+      "target": 2000,
+      "additional_samples": 500,
+      "planned_page_requests": 500
+    },
+    {
+      "stage": 5,
+      "target": 3000,
+      "additional_samples": 1000,
+      "planned_page_requests": 998
+    }
+  ],
+  "api_called": false,
+  "collection_started": false,
+  "overall_passed": true,
+  "status": "PASS"
+}
