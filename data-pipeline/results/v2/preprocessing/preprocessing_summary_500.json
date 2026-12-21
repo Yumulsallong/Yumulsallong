@@ -1,0 +1,121 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "source_data_sha256": "9715fff1dd5bcf2799d82e2ebab36db50427f23ae142368236eaca807a3349ff",
+  "output_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "validation": {
+    "original_count": 500,
+    "processed_count": 500,
+    "unique_id_count": 500,
+    "same_id_order": true,
+    "same_sampling_metadata": true,
+    "same_enrichment_metadata": true,
+    "same_material_code": true,
+    "stratum_mismatch_count": 0,
+    "analysis_eligible_count": 500,
+    "passed": true
+  },
+  "field_quality": {
+    "name": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 6.97,
+      "max_length": 68
+    },
+    "normalized_name": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 6.98,
+      "max_length": 68
+    },
+    "era": {
+      "valid_count": 478,
+      "missing_count": 22,
+      "coverage_pct": 95.6,
+      "average_length": 3.03,
+      "max_length": 8
+    },
+    "material": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 2.08,
+      "max_length": 5
+    },
+    "purpose": {
+      "valid_count": 414,
+      "missing_count": 86,
+      "coverage_pct": 82.8,
+      "average_length": 2.05,
+      "max_length": 5
+    },
+    "museum": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 7.1,
+      "max_length": 16
+    },
+    "description": {
+      "valid_count": 357,
+      "missing_count": 143,
+      "coverage_pct": 71.4,
+      "average_length": 69.32,
+      "max_length": 639
+    },
+    "description_for_analysis": {
+      "valid_count": 357,
+      "missing_count": 143,
+      "coverage_pct": 71.4,
+      "average_length": 68.87,
+      "max_length": 639
+    },
+    "keywords": {
+      "valid_count": 243,
+      "missing_count": 257,
+      "coverage_pct": 48.6,
+      "average_length": 6.93,
+      "max_length": 46
+    },
+    "text_a": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 6.98,
+      "max_length": 68
+    },
+    "text_b": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 16.25,
+      "max_length": 68
+    },
+    "text_c": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0,
+      "average_length": 85.83,
+      "max_length": 659
+    }
+  },
+  "name_quality": {
+    "unique_normalized_names": 437,
+    "duplicate_name_groups": 41,
+    "duplicate_name_excess_count": 63
+  },
+  "description_cleanup_counts": {
+    "TRAILING_REFERENCE": 4
+  },
+  "context_coverage": {
+    "era": 439,
+    "material": 484,
+    "purpose": 394
+  },
+  "text_definition": {
+    "text_a": "normalized_name",
+    "text_b": "text_a + informative era/material/purpose",
+    "text_c": "text_b + description_for_analysis"
+  }
+}
