@@ -1,0 +1,76 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+  "target_count": 500,
+  "candidate_count": 8,
+  "model_id": "E_C",
+  "selected_configuration": {
+    "demand_scope": "ALL",
+    "similarity_mode": "ADJUSTED",
+    "weight_policy": "INVERSE",
+    "constraint_id": "C3",
+    "constraint": {
+      "max_material": 1,
+      "max_era": 2
+    }
+  },
+  "source_final_csv_sha256": "3241ab5d23b036dd679fc1c1ba4fba35f00b83b93558a08619924480328567b2",
+  "source_final_summary_sha256": "ba735380570a89cab08135b58ef27cf60f01f3e4a577e5107dd652303fbbac4c",
+  "final_metrics": {
+    "adjusted_all_inverse_coverage": 0.2720520693518448,
+    "adjusted_eligible_inverse_coverage": 0.29015641336226394,
+    "raw_all_coverage": 0.8747121533447428,
+    "raw_eligible_coverage": 0.8783289229559068,
+    "pairwise_diversity": 0.16583903757012236,
+    "material_count": 8,
+    "era_count": 5,
+    "purpose_count": 5
+  },
+  "objective_retention_pct": 99.56104907199528,
+  "round_count": 3,
+  "match_count": 7,
+  "rounds": [
+    {
+      "round_size": 8,
+      "match_count": 4,
+      "advancing_count": 4
+    },
+    {
+      "round_size": 4,
+      "match_count": 2,
+      "advancing_count": 2
+    },
+    {
+      "round_size": 2,
+      "match_count": 1,
+      "advancing_count": 1
+    }
+  ],
+  "human_review_completed": true,
+  "service_dataset_generated": true,
+  "database_mapping_completed": false,
+  "database_insert_completed": false,
+  "image_assets_verified": false,
+  "production_finalized": false,
+  "population_sufficiency_proven": false,
+  "validation": {
+    "candidate_count_passed": true,
+    "unique_source_id_passed": true,
+    "source_id_order_passed": true,
+    "display_name_passed": true,
+    "unique_display_name_passed": true,
+    "material_diversity_passed": true,
+    "dataset_version_passed": true,
+    "source_page_passed": true,
+    "round_count_passed": true,
+    "match_count_passed": true,
+    "round_structure_passed": true,
+    "passed": true,
+    "saved_files_passed": true
+  },
+  "output_sha256": {
+    "worldcup_candidates_500.csv": "ea4fdc5a5bcc460d6009bf8740aea79b97474f5203089e14cef11005676e3686",
+    "worldcup_dataset_500.json": "c806fb7e99e0b664505f0ed9e8ea30e145be8709e20509e05769479110038713"
+  },
+  "overall_passed": true
+}

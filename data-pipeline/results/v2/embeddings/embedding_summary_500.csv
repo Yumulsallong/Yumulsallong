@@ -1,0 +1,4 @@
+﻿experiment_id,text_field,document_count,embedding_dimension,min_token_length,max_token_length,average_token_length,truncated_count,zero_vector_count,nan_count,infinity_count,average_norm,shape_passed,finite_passed,normalization_passed,elapsed_seconds,passed,matrix_file,input_text_sha256
+E_A,text_a,500,384,6,49,11.0,0,0,0,0,1.0,True,True,True,5.49,True,E_A_matrix.npy,172e1d2f449a7caeef08fcb24d4bb91558b0e8410f1d9a08fa68c00958b6efd3
+E_B,text_b,500,384,7,49,16.57,0,0,0,0,1.0,True,True,True,5.78,True,E_B_matrix.npy,b23a37f23a3e0f57a5982440430babef50a88e1fc3fbfe2e782dfd0ed242ecd7
+E_C,text_c,500,384,7,462,63.14,0,0,0,0,1.0,True,True,True,15.36,True,E_C_matrix.npy,bee4ad59dcf98bbf37e6ec2dc0b7942912212ae001150fa9263be64e5d434139

@@ -1,0 +1,125 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "data_sha256": "b3adb12961dfe538016f5d006089751af91eae12baa16e4b6d4f582419e1a10f",
+  "indices_sha256": "b2b516fadb26747fe6bf6bdcd9b1d37e1f0ede339605155e55ea98e73c8ca6c4",
+  "validation": {
+    "target_count": 500,
+    "actual_count": 500,
+    "unique_id_count": 500,
+    "missing_id_count": 0,
+    "duplicate_id_count": 0,
+    "unique_sample_key_count": 500,
+    "sample_keys_passed": true,
+    "order_passed": true,
+    "metadata_error_count": 0,
+    "filter_error_count": 0,
+    "image_field_count": 0,
+    "material_allocation_passed": true,
+    "checkpoint_passed": true,
+    "passed": true
+  },
+  "field_quality": {
+    "nameKr": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0
+    },
+    "name": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0
+    },
+    "nationalityCode": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0
+    },
+    "nationalityName2": {
+      "valid_count": 0,
+      "missing_count": 500,
+      "coverage_pct": 0.0
+    },
+    "materialCode": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0
+    },
+    "materialName1": {
+      "valid_count": 0,
+      "missing_count": 500,
+      "coverage_pct": 0.0
+    },
+    "purposeCode": {
+      "valid_count": 414,
+      "missing_count": 86,
+      "coverage_pct": 82.8
+    },
+    "purposeName1": {
+      "valid_count": 0,
+      "missing_count": 500,
+      "coverage_pct": 0.0
+    },
+    "museumName2": {
+      "valid_count": 500,
+      "missing_count": 0,
+      "coverage_pct": 100.0
+    },
+    "desc": {
+      "valid_count": 0,
+      "missing_count": 500,
+      "coverage_pct": 0.0
+    },
+    "indexWord": {
+      "valid_count": 243,
+      "missing_count": 257,
+      "coverage_pct": 48.6
+    }
+  },
+  "name_quality": {
+    "missing_name_count": 0,
+    "unique_name_count": 437,
+    "duplicate_name_count": 63,
+    "top_duplicate_names": [
+      {
+        "name": "암키와 편",
+        "count": 5
+      },
+      {
+        "name": "암키와",
+        "count": 5
+      },
+      {
+        "name": "칠기 조각",
+        "count": 5
+      },
+      {
+        "name": "청동 숟가락",
+        "count": 4
+      },
+      {
+        "name": "토기 저부편",
+        "count": 4
+      },
+      {
+        "name": "사각 귀족호두",
+        "count": 4
+      },
+      {
+        "name": "고무신",
+        "count": 4
+      },
+      {
+        "name": "암키와 조각",
+        "count": 3
+      },
+      {
+        "name": "수키와편",
+        "count": 3
+      },
+      {
+        "name": "平瓦片",
+        "count": 3
+      }
+    ]
+  }
+}

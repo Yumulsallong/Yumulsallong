@@ -1,0 +1,55 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "source_data_sha256": "b3adb12961dfe538016f5d006089751af91eae12baa16e4b6d4f582419e1a10f",
+  "target_count": 500,
+  "resolved_count": 500,
+  "available_count": 500,
+  "no_detail_count": 0,
+  "conflict_count": 0,
+  "retry_pending_count": 0,
+  "unattempted_count": 0,
+  "new_available_count": 50,
+  "api_client_invocations": 50,
+  "max_calls_this_run": 150,
+  "detail_coverage_pct": 100.0,
+  "field_quality": {
+    "nameKr": {
+      "valid_count": 500,
+      "coverage_of_target_pct": 100.0,
+      "coverage_of_available_pct": 100.0
+    },
+    "nationalityName2": {
+      "valid_count": 478,
+      "coverage_of_target_pct": 95.6,
+      "coverage_of_available_pct": 95.6
+    },
+    "materialName1": {
+      "valid_count": 500,
+      "coverage_of_target_pct": 100.0,
+      "coverage_of_available_pct": 100.0
+    },
+    "purposeName1": {
+      "valid_count": 414,
+      "coverage_of_target_pct": 82.8,
+      "coverage_of_available_pct": 82.8
+    },
+    "museumName2": {
+      "valid_count": 500,
+      "coverage_of_target_pct": 100.0,
+      "coverage_of_available_pct": 100.0
+    },
+    "desc": {
+      "valid_count": 357,
+      "coverage_of_target_pct": 71.4,
+      "coverage_of_available_pct": 71.4
+    },
+    "indexWord": {
+      "valid_count": 243,
+      "coverage_of_target_pct": 48.6,
+      "coverage_of_available_pct": 48.6
+    }
+  },
+  "status": "COMPLETE",
+  "output_sha256": "ad171d8de6dd02c621abf78e1b138ed08f580752d752a7c19522f10fbeb8869f",
+  "overall_passed": true
+}

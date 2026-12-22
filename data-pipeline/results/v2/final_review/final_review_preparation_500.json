@@ -1,0 +1,93 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "target_count": 500,
+  "selected_k": 8,
+  "worldcup_match_count": 7,
+  "model_id": "E_C",
+  "selected_experiment_id": "ALL_ADJUSTED_INVERSE_C3",
+  "source_data_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "candidate_audit_sha256": "48520b9217e27b6a25d057d67f5d43af9502cd58e9d9a7385eaff046cb453a35",
+  "selection_decision_sha256": "c008f2b59c22f1ac28ee4707a5fae0aa4c11449e9afeff3a8c51987b22e3c455",
+  "selected_representatives_sha256": "c627a94d9483db19277f653174e3bbfed394f6ef8dab6b4ff552be317f92f8bf",
+  "stability_summary_sha256": "0ec189d7119480576dadfb64dd91fc03a9eb0e03ff6488f0e2de15ae84e33268",
+  "pilot_stability_passed": true,
+  "review_target_count": 8,
+  "selected_artifacts": [
+    {
+      "selection_order": 1,
+      "artifact_id": "PS0100100600108877900000",
+      "name": "회청사기 접시",
+      "material": "도자기",
+      "era": "조선",
+      "museum": "국립진주박물관"
+    },
+    {
+      "selection_order": 2,
+      "artifact_id": "PS0100100102401079400000",
+      "name": "어음/사찰",
+      "material": "지",
+      "era": "광복이후",
+      "museum": "국립중앙박물관"
+    },
+    {
+      "selection_order": 3,
+      "artifact_id": "PS0100101000100702900000",
+      "name": "굽다리 접시",
+      "material": "토제",
+      "era": "삼국",
+      "museum": "국립김해박물관"
+    },
+    {
+      "selection_order": 4,
+      "artifact_id": "PS0100100901200134300000",
+      "name": "鐵製棺釘",
+      "material": "금속",
+      "era": "조선",
+      "museum": "국립대구박물관"
+    },
+    {
+      "selection_order": 5,
+      "artifact_id": "PS0100325000100130200000",
+      "name": "작두",
+      "material": "나무",
+      "era": "광복이후",
+      "museum": "창원역사민속관"
+    },
+    {
+      "selection_order": 6,
+      "artifact_id": "PS0100206600203063900000",
+      "name": "등잔대",
+      "material": "유리/보석",
+      "era": "시대미상",
+      "museum": "국립농업박물관"
+    },
+    {
+      "selection_order": 7,
+      "artifact_id": "PS0100308700204648600000",
+      "name": "석구",
+      "material": "석",
+      "era": "청동기",
+      "museum": "울산박물관"
+    },
+    {
+      "selection_order": 8,
+      "artifact_id": "PS0100301900200192500000",
+      "name": "가방",
+      "material": "피모",
+      "era": "일제강점",
+      "museum": "안동시립민속박물관"
+    }
+  ],
+  "review_file": "config/v2/worldcup_final_review_500.csv",
+  "manual_review_validated": false,
+  "image_validation_completed": false,
+  "population_sufficiency_proven": false,
+  "production_finalized": false,
+  "validation": {
+    "previous_results_passed": true,
+    "selected_count_passed": true,
+    "unique_id_passed": true,
+    "passed": true
+  },
+  "overall_passed": true
+}

@@ -1,0 +1,140 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "source_data_sha256": "b3adb12961dfe538016f5d006089751af91eae12baa16e4b6d4f582419e1a10f",
+  "detail_data_sha256": "ad171d8de6dd02c621abf78e1b138ed08f580752d752a7c19522f10fbeb8869f",
+  "code_table_sha256": {
+    "era": "8171e9e92f40be0dfbf3ac7f5efc4981bed6d7c48f94101c4fa5504e9a7abc1f",
+    "material": "617c71720ffa050f8fd220c273309909f55511f59a06202fb2b1eeeddb7c3fcb",
+    "purpose": "73f08d954bcbec23a9a2add4e746172dfb00331f2bdb1e818943de60b2f0fcf7"
+  },
+  "detail_status_counts": {
+    "AVAILABLE": 500
+  },
+  "field_quality": {
+    "nameKr": {
+      "list_valid": 500,
+      "detail_valid": 500,
+      "enriched_valid": 500,
+      "missing": 0,
+      "coverage_pct": 100.0,
+      "sources": {
+        "LIST": 500
+      }
+    },
+    "nationalityCode": {
+      "list_valid": 500,
+      "detail_valid": 500,
+      "enriched_valid": 500,
+      "missing": 0,
+      "coverage_pct": 100.0,
+      "sources": {
+        "LIST": 500
+      }
+    },
+    "nationalityName2": {
+      "list_valid": 0,
+      "detail_valid": 478,
+      "enriched_valid": 478,
+      "missing": 22,
+      "coverage_pct": 95.6,
+      "sources": {
+        "CODE_TABLE": 478,
+        "MISSING": 22
+      }
+    },
+    "materialCode": {
+      "list_valid": 500,
+      "detail_valid": 500,
+      "enriched_valid": 500,
+      "missing": 0,
+      "coverage_pct": 100.0,
+      "sources": {
+        "LIST": 500
+      }
+    },
+    "materialName1": {
+      "list_valid": 0,
+      "detail_valid": 500,
+      "enriched_valid": 500,
+      "missing": 0,
+      "coverage_pct": 100.0,
+      "sources": {
+        "CODE_TABLE": 500
+      }
+    },
+    "purposeCode": {
+      "list_valid": 414,
+      "detail_valid": 414,
+      "enriched_valid": 414,
+      "missing": 86,
+      "coverage_pct": 82.8,
+      "sources": {
+        "LIST": 414,
+        "MISSING": 86
+      }
+    },
+    "purposeName1": {
+      "list_valid": 0,
+      "detail_valid": 414,
+      "enriched_valid": 414,
+      "missing": 86,
+      "coverage_pct": 82.8,
+      "sources": {
+        "CODE_TABLE": 414,
+        "MISSING": 86
+      }
+    },
+    "museumName2": {
+      "list_valid": 500,
+      "detail_valid": 500,
+      "enriched_valid": 500,
+      "missing": 0,
+      "coverage_pct": 100.0,
+      "sources": {
+        "LIST": 500
+      }
+    },
+    "desc": {
+      "list_valid": 0,
+      "detail_valid": 357,
+      "enriched_valid": 357,
+      "missing": 143,
+      "coverage_pct": 71.4,
+      "sources": {
+        "DETAIL": 357,
+        "MISSING": 143
+      }
+    },
+    "indexWord": {
+      "list_valid": 243,
+      "detail_valid": 243,
+      "enriched_valid": 243,
+      "missing": 257,
+      "coverage_pct": 48.6,
+      "sources": {
+        "MISSING": 257,
+        "DETAIL": 243
+      }
+    }
+  },
+  "classification_conflicts": {},
+  "unmapped_classification_counts": {
+    "era": 0,
+    "material": 0,
+    "purpose": 0
+  },
+  "known_era_count": 439,
+  "output_sha256": "9715fff1dd5bcf2799d82e2ebab36db50427f23ae142368236eaca807a3349ff",
+  "validation": {
+    "original_count": 500,
+    "enriched_count": 500,
+    "unique_id_count": 500,
+    "same_id_order": true,
+    "same_sampling_metadata": true,
+    "same_material_code": true,
+    "material_stratum_mismatch_count": 0,
+    "image_field_count": 0,
+    "missing_name_count": 0,
+    "passed": true
+  }
+}

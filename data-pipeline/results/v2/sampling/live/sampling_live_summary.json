@@ -1,0 +1,21 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "method": "HYBRID_10",
+  "page_size": 10,
+  "reference_population": {
+    "start_count": 2788102,
+    "end_count": 2788102,
+    "count_consistent": true
+  },
+  "start_population_count": 2787639,
+  "end_population_count": 2787639,
+  "population_count_consistent": true,
+  "reference_material_count_sum": 2776830,
+  "live_material_count_sum": 2776367,
+  "api_client_invocations": 57,
+  "overall_passed": true,
+  "status": "PASS",
+  "plan_row_count": 90,
+  "probes_total": 54,
+  "probes_passed": 54
+}

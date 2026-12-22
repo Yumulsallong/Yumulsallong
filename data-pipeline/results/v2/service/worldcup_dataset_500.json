@@ -1,0 +1,147 @@
+{
+  "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+  "source": "EMUSEUM",
+  "run_id": "20261221T163735524128Z",
+  "analysis_target_count": 500,
+  "candidate_count": 8,
+  "round_count": 3,
+  "match_count": 7,
+  "rounds": [
+    {
+      "round_size": 8,
+      "match_count": 4,
+      "advancing_count": 4
+    },
+    {
+      "round_size": 4,
+      "match_count": 2,
+      "advancing_count": 2
+    },
+    {
+      "round_size": 2,
+      "match_count": 1,
+      "advancing_count": 1
+    }
+  ],
+  "initial_order_policy": "SHUFFLE_AT_SESSION_START",
+  "artifact_id_policy": "MAP_EXTERNAL_SOURCE_ID_TO_DATABASE_ARTIFACT_ID",
+  "image_policy": "RESOLVE_FROM_DATABASE_ARTIFACT_IMAGE",
+  "human_review_completed": true,
+  "image_assets_verified": false,
+  "database_mapping_completed": false,
+  "deployment_status": "PENDING_DATABASE_MAPPING",
+  "candidates": [
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 1,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100100600108877900000",
+      "display_name": "회청사기 접시",
+      "original_name": "회청사기 접시",
+      "era": "조선",
+      "material": "도자기",
+      "purpose": "식",
+      "museum": "국립진주박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100100600108877900000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 2,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100328800200257000000",
+      "display_name": "도깨비 감투 (3)",
+      "original_name": "도깨비 감투 (3)",
+      "era": "광복이후",
+      "material": "지",
+      "purpose": "",
+      "museum": "한국만화박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100328800200257000000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 3,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100101000100702900000",
+      "display_name": "굽다리 접시",
+      "original_name": "굽다리 접시",
+      "era": "삼국",
+      "material": "토제",
+      "purpose": "사회생활",
+      "museum": "국립김해박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100101000100702900000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 4,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100100901200134300000",
+      "display_name": "철제 관정(관못)",
+      "original_name": "鐵製棺釘",
+      "era": "조선",
+      "material": "금속",
+      "purpose": "사회생활",
+      "museum": "국립대구박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100100901200134300000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 5,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100325000100130200000",
+      "display_name": "작두",
+      "original_name": "작두",
+      "era": "광복이후",
+      "material": "나무",
+      "purpose": "산업/생업",
+      "museum": "창원역사민속관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100325000100130200000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 6,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100206600203063900000",
+      "display_name": "등잔대",
+      "original_name": "등잔대",
+      "era": "시대미상",
+      "material": "유리/보석",
+      "purpose": "주",
+      "museum": "국립농업박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100206600203063900000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 7,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100308700204648600000",
+      "display_name": "석구(돌공)",
+      "original_name": "석구",
+      "era": "청동기",
+      "material": "석",
+      "purpose": "산업/생업",
+      "museum": "울산박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100308700204648600000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    },
+    {
+      "dataset_version": "worldcup-v2-500-3241ab5d23b0",
+      "selection_order": 8,
+      "source": "EMUSEUM",
+      "source_artifact_id": "PS0100301900200192500000",
+      "display_name": "가방",
+      "original_name": "가방",
+      "era": "일제강점",
+      "material": "피모",
+      "purpose": "의",
+      "museum": "안동시립민속박물관",
+      "source_page": "https://emuseum.go.kr/detail?relicId=PS0100301900200192500000",
+      "image_status": "PENDING_DB_IMAGE_CHECK"
+    }
+  ]
+}

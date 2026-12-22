@@ -1,0 +1,83 @@
+{
+  "target_count": 1000,
+  "experiment_id": "STRICT_S3_INV",
+  "selected_k": 10,
+  "worldcup_match_count": 9,
+  "decision_method": "Elbow sensitivity and Pareto comparison",
+  "performance": {
+    "raw_inverse_coverage": 0.8984286480033168,
+    "adjusted_inverse_coverage": 0.34582944459840403,
+    "high_similarity_coverage": 0.5284209307710117,
+    "pairwise_diversity": 0.15690443383322816,
+    "gain_recovery_ratio": 0.5839459578448851,
+    "random_improvement": 0.12782320721780716
+  },
+  "selected_artifacts": [
+    {
+      "selection_order": 1,
+      "artifact_id": "PS0100100901200116500000",
+      "name": "土製盌片"
+    },
+    {
+      "selection_order": 2,
+      "artifact_id": "PS0100302200100577700000",
+      "name": "상업 부기"
+    },
+    {
+      "selection_order": 3,
+      "artifact_id": "PS0100201300600159400000",
+      "name": "청자접시"
+    },
+    {
+      "selection_order": 4,
+      "artifact_id": "PS0100100201800784900000",
+      "name": "砥石"
+    },
+    {
+      "selection_order": 5,
+      "artifact_id": "PS0100100201100794500000",
+      "name": "燈盞"
+    },
+    {
+      "selection_order": 6,
+      "artifact_id": "PS0100420600100126900000",
+      "name": "靑年"
+    },
+    {
+      "selection_order": 7,
+      "artifact_id": "PS0100304000500073100000",
+      "name": "풍경화(수채풍경431)"
+    },
+    {
+      "selection_order": 8,
+      "artifact_id": "PS0100100200100381200000",
+      "name": "靑銅銙帶"
+    },
+    {
+      "selection_order": 9,
+      "artifact_id": "PS0100325200100416200000",
+      "name": "OB CF모음"
+    },
+    {
+      "selection_order": 10,
+      "artifact_id": "PS0100200100101117100000",
+      "name": "갓"
+    }
+  ],
+  "validation": {
+    "audit_count_passed": true,
+    "selected_count_passed": true,
+    "unique_id_passed": true,
+    "unique_name_passed": true,
+    "selection_order_passed": true,
+    "name_passed": true,
+    "normalized_name_passed": true,
+    "eligibility_passed": true,
+    "performance_eligibility_passed": true,
+    "match_count_passed": true,
+    "pareto_passed": true,
+    "passed": true
+  },
+  "human_review_completed": false,
+  "image_validation_completed": false
+}

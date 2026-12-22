@@ -1,0 +1,150 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "source_data_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "candidate_audit_sha256": "48520b9217e27b6a25d057d67f5d43af9502cd58e9d9a7385eaff046cb453a35",
+  "artifact_index_sha256": "58af55196a87a2a9a47dda45cb197388ded80d6dd37f03a32012b6a555f58b65",
+  "source_E_A_sha256": "84043c97c2ce94cbb0920f5ede07527fc3a414cc7f271d2d4ba0c00b00b12bc2",
+  "target_count": 500,
+  "candidate_count": 301,
+  "model_name": "intfloat/multilingual-e5-small",
+  "requested_revision": null,
+  "resolved_revision": null,
+  "device": "cpu",
+  "batch_size": 16,
+  "max_sequence_length": 512,
+  "text_prefix": "query: ",
+  "package_versions": {
+    "numpy": "2.5.5",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.0",
+    "torch": "2.15.0"
+  },
+  "field_order": [
+    "name",
+    "era",
+    "material",
+    "purpose",
+    "description"
+  ],
+  "combination": "sqrt-weight concatenation with row-wise L2 normalization",
+  "missing_policy": "zero block; normalize over available field weights",
+  "field_embeddings": [
+    {
+      "field": "name",
+      "valid_count": 500,
+      "missing_count": 0,
+      "unique_value_count": 437,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 9.71,
+      "passed": true
+    },
+    {
+      "field": "era",
+      "valid_count": 439,
+      "missing_count": 61,
+      "unique_value_count": 19,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 0.17,
+      "passed": true
+    },
+    {
+      "field": "material",
+      "valid_count": 484,
+      "missing_count": 16,
+      "unique_value_count": 17,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 0.2,
+      "passed": true
+    },
+    {
+      "field": "purpose",
+      "valid_count": 394,
+      "missing_count": 106,
+      "unique_value_count": 12,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 0.22,
+      "passed": true
+    },
+    {
+      "field": "description",
+      "valid_count": 357,
+      "missing_count": 143,
+      "unique_value_count": 356,
+      "embedding_dimension": 384,
+      "elapsed_seconds": 38.44,
+      "passed": true
+    }
+  ],
+  "name_embedding_validation": {
+    "minimum_similarity": 0.9999998807907104,
+    "average_similarity": 1.0,
+    "passed": true
+  },
+  "weighted_experiments": [
+    {
+      "experiment_id": "W1",
+      "weights": {
+        "name": 0.6,
+        "era": 0.1,
+        "material": 0.15,
+        "purpose": 0.05,
+        "description": 0.1
+      },
+      "document_count": 500,
+      "dimension": 1920,
+      "zero_vector_count": 0,
+      "min_available_weight": 0.6,
+      "average_available_weight": 0.9438,
+      "all_fields_available_count": 289,
+      "matrix_file": "W1_matrix.npy",
+      "passed": true
+    },
+    {
+      "experiment_id": "W2",
+      "weights": {
+        "name": 0.4,
+        "era": 0.1,
+        "material": 0.15,
+        "purpose": 0.1,
+        "description": 0.25
+      },
+      "document_count": 500,
+      "dimension": 1920,
+      "zero_vector_count": 0,
+      "min_available_weight": 0.4,
+      "average_available_weight": 0.8903,
+      "all_fields_available_count": 289,
+      "matrix_file": "W2_matrix.npy",
+      "passed": true
+    },
+    {
+      "experiment_id": "W3",
+      "weights": {
+        "name": 0.25,
+        "era": 0.1,
+        "material": 0.15,
+        "purpose": 0.1,
+        "description": 0.4
+      },
+      "document_count": 500,
+      "dimension": 1920,
+      "zero_vector_count": 0,
+      "min_available_weight": 0.25,
+      "average_available_weight": 0.8474,
+      "all_fields_available_count": 289,
+      "matrix_file": "W3_matrix.npy",
+      "passed": true
+    }
+  ],
+  "matrix_hashes": {
+    "name": "84043c97c2ce94cbb0920f5ede07527fc3a414cc7f271d2d4ba0c00b00b12bc2",
+    "era": "b8fa4b172de7a0d2a7c1285fd537615e0cce13c34949011ada09f898552e179d",
+    "material": "ade71272445645ecec3d5afa4087349e493d66a38ddd5e168647dbb9e8bcaaed",
+    "purpose": "40428369726d6e000a04d07194c8e0a8c1591f37bd3113d8f92d1e80458ddb2e",
+    "description": "7c1675f7d59181bdd956207f38f2820dcf0358f1e215d11d7d88b2afa47407b0",
+    "W1": "c770d6e7f46eafd757c9ecc1138a9dc989286afee7a7fcd6d427aa6e26f6e166",
+    "W2": "91e9bd99966c55a18d026b02229e8fd29014186f7edc22712439647223c5e735",
+    "W3": "31c51466475606f5bcb48f7eeaad70c8b1032195f14c946416f887e1d92d2952"
+  },
+  "overall_passed": true
+}

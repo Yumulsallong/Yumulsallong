@@ -1,0 +1,54 @@
+{
+  "target_count": 1000,
+  "actual_count": 998,
+  "api_calls": 2,
+  "cache_hits": 998,
+  "failed_count_this_run": 2,
+  "failed_ids_this_run": [
+    "PS0100101300101692500000",
+    "PS0100100900101746900000"
+  ],
+  "completed": false,
+  "quality": {
+    "total_count": 998,
+    "fields": {
+      "nameKr": {
+        "valid_count": 998,
+        "missing_count": 0,
+        "coverage_ratio": 100.0
+      },
+      "nationalityName2": {
+        "valid_count": 958,
+        "missing_count": 40,
+        "coverage_ratio": 95.992
+      },
+      "materialName1": {
+        "valid_count": 998,
+        "missing_count": 0,
+        "coverage_ratio": 100.0
+      },
+      "purposeName1": {
+        "valid_count": 836,
+        "missing_count": 162,
+        "coverage_ratio": 83.7675
+      },
+      "museumName2": {
+        "valid_count": 998,
+        "missing_count": 0,
+        "coverage_ratio": 100.0
+      },
+      "desc": {
+        "valid_count": 754,
+        "missing_count": 244,
+        "coverage_ratio": 75.5511
+      },
+      "indexWord": {
+        "valid_count": 418,
+        "missing_count": 580,
+        "coverage_ratio": 41.8838
+      }
+    },
+    "description_count": 754,
+    "average_description_length": 93.66
+  }
+}

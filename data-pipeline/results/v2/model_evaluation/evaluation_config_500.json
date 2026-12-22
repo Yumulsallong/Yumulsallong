@@ -1,0 +1,156 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "source_data_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "candidate_audit_sha256": "48520b9217e27b6a25d057d67f5d43af9502cd58e9d9a7385eaff046cb453a35",
+  "artifact_index_sha256": "58af55196a87a2a9a47dda45cb197388ded80d6dd37f03a32012b6a555f58b65",
+  "target_count": 500,
+  "candidate_count": 301,
+  "random_seed": 42,
+  "anchor_policy": "one eligible unique name per material stratum",
+  "search_scope": "ALL",
+  "exclude_same_normalized_name": true,
+  "unique_neighbor_names": true,
+  "anchor_count": 14,
+  "anchors": [
+    {
+      "artifact_id": "PS0100100100400003500000",
+      "name": "유제원통형삼층(鍮製圓筒形三層) 찬합",
+      "material": "금속",
+      "era": "",
+      "stratum_code": "PS08001"
+    },
+    {
+      "artifact_id": "PS0100100200107143700000",
+      "name": "圓瓦",
+      "material": "토제",
+      "era": "조선",
+      "stratum_code": "PS08002"
+    },
+    {
+      "artifact_id": "PS0100101200108627600000",
+      "name": "백자 발",
+      "material": "도자기",
+      "era": "조선",
+      "stratum_code": "PS08003"
+    },
+    {
+      "artifact_id": "PS0100100700100862600000",
+      "name": "돌끌 石鑿",
+      "material": "석",
+      "era": "청동기",
+      "stratum_code": "PS08004"
+    },
+    {
+      "artifact_id": "PS0100100200107373700000",
+      "name": "琉璃製玉",
+      "material": "유리/보석",
+      "era": "통일신라",
+      "stratum_code": "PS08005"
+    },
+    {
+      "artifact_id": "PS0100200100100942000000",
+      "name": "다섯째양반",
+      "material": "초제",
+      "era": "광복이후",
+      "stratum_code": "PS08006"
+    },
+    {
+      "artifact_id": "PS0100301900200268700000",
+      "name": "다식판",
+      "material": "나무",
+      "era": "광복이후",
+      "stratum_code": "PS08007"
+    },
+    {
+      "artifact_id": "PS0100506300100118900000",
+      "name": "귀이개 뒤꽂이",
+      "material": "골각패갑",
+      "era": "조선",
+      "stratum_code": "PS08008"
+    },
+    {
+      "artifact_id": "PS0100201100300041700004",
+      "name": "사례편람(제4책)",
+      "material": "지",
+      "era": "조선",
+      "stratum_code": "PS08009"
+    },
+    {
+      "artifact_id": "PS0100100900300494700000",
+      "name": "북",
+      "material": "피모",
+      "era": "광복이후",
+      "stratum_code": "PS08010"
+    },
+    {
+      "artifact_id": "PS0100200100102313000000",
+      "name": "속바지",
+      "material": "사직",
+      "era": "일제강점",
+      "stratum_code": "PS08011"
+    },
+    {
+      "artifact_id": "PS0100203600100013900000",
+      "name": "고무신",
+      "material": "고무",
+      "era": "광복이후",
+      "stratum_code": "PS08015"
+    },
+    {
+      "artifact_id": "PS0100200100106679600000",
+      "name": "전화기",
+      "material": "합성재질",
+      "era": "광복이후",
+      "stratum_code": "PS08016"
+    },
+    {
+      "artifact_id": "PS0100101000106899100000",
+      "name": "칠기 원모양 두형용기",
+      "material": "칠기",
+      "era": "원삼국",
+      "stratum_code": "PS08017"
+    }
+  ],
+  "top_k": 2,
+  "model_ids": [
+    "A13",
+    "A14",
+    "B13",
+    "B14",
+    "C13",
+    "C14",
+    "E_A",
+    "E_B",
+    "E_C",
+    "W1",
+    "W2",
+    "W3"
+  ],
+  "matrix_hashes": {
+    "A13": "fd99e993fbbe2af8f4ca5487bde9c177b3bfa78ff497768d91fa48ab528cd6b3",
+    "A14": "6f941632d8e60a49a9da2269a1a2aaf38dc089f6a70954beb8b88a754770c2c5",
+    "B13": "3d1779a3fec7269c883549d44eb699acd3e97efba4a2a6cfbba1df544b93adae",
+    "B14": "a23de8d3a0f15f2e6c1decc641314ab02d9b9b68672004f5f7e99ba51696f2c7",
+    "C13": "56df92ece6499af4b4d8c1a7b1bd3e569c184d7036f56810f7377b5dde9fdaee",
+    "C14": "e69fe2a7ad64aa88d0be1c270e8eb3ecaee7506ee4434021d8cf1d7d3a3c2b78",
+    "E_A": "84043c97c2ce94cbb0920f5ede07527fc3a414cc7f271d2d4ba0c00b00b12bc2",
+    "E_B": "c4c509c405de357751b0bf83f4a84278962e8f08c7886ad3eccfb5c40626fc57",
+    "E_C": "25c71eeb93163d75cd5d994e6405203901ee4edb2df7678a2fe462f2a42874a1",
+    "W1": "c770d6e7f46eafd757c9ecc1138a9dc989286afee7a7fcd6d427aa6e26f6e166",
+    "W2": "91e9bd99966c55a18d026b02229e8fd29014186f7edc22712439647223c5e735",
+    "W3": "31c51466475606f5bcb48f7eeaad70c8b1032195f14c946416f887e1d92d2952"
+  },
+  "ranking_count": 336,
+  "review_pair_count": 128,
+  "rankings_sha256": "de60a95ee7abd06eec86460481b1cf3c3d3bdd549cede9a8a092667e54178181",
+  "review_metadata_sha256": "2a2a47fcea14b916a8ae425e4f5980af6fe6cb7fd094415205161465b57ef485",
+  "relevance_labels": {
+    "0": "unrelated",
+    "1": "partially related",
+    "2": "highly related",
+    "U": "insufficient information"
+  },
+  "primary_metric": "pooled_nDCG@2",
+  "similarity_method": "float64 cosine with explicit L2 norm denominator",
+  "overall_passed": true
+}

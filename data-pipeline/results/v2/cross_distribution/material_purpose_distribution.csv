@@ -1,0 +1,253 @@
+﻿query_type,pair_type,left_category,left_code,left_name,right_category,right_code,right_name,count,left_marginal,right_marginal,bound_passed,strict_intersection,status,attempts,error,population_ratio,left_conditional_ratio,right_conditional_ratio
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09099,기타자료,630,49277,43188,True,True,SUCCESS,1,,0.022596,1.278487,1.458739
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09013,미디어,5100,49277,107555,True,True,SUCCESS,1,,0.18292,10.349656,4.74176
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09012,과학기술,16,49277,488,True,True,SUCCESS,1,,0.000574,0.03247,3.278689
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09011,보건의료,438,49277,3016,True,True,SUCCESS,1,,0.01571,0.888853,14.522546
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09010,군사,50,49277,55971,True,True,SUCCESS,1,,0.001793,0.101467,0.089332
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09009,문화예술,2443,49277,143433,True,True,SUCCESS,1,,0.087622,4.957688,1.703234
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09008,종교신앙,29,49277,24196,True,True,SUCCESS,1,,0.00104,0.058851,0.119855
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09007,사회생활,445,49277,358723,True,True,SUCCESS,1,,0.015961,0.903058,0.124051
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09006,전통과학,341,49277,16745,True,True,SUCCESS,1,,0.012231,0.692006,2.036429
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09005,교통/통신,249,49277,42116,True,True,SUCCESS,1,,0.008931,0.505307,0.591224
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09004,산업/생업,527,49277,238102,True,True,SUCCESS,1,,0.018902,1.069464,0.221334
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09003,주,1018,49277,315824,True,True,SUCCESS,1,,0.036512,2.065873,0.322331
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09002,식,270,49277,987905,True,True,SUCCESS,1,,0.009684,0.547923,0.027331
+JOINT,material_purpose,material,PS08099,기타,purpose,PS09001,의,412,49277,60572,True,True,SUCCESS,1,,0.014777,0.83609,0.680182
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09099,기타자료,176,391,43188,True,True,SUCCESS,1,,0.006313,45.012788,0.407521
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09013,미디어,2,391,107555,True,True,SUCCESS,1,,7.2e-05,0.511509,0.00186
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09012,과학기술,0,391,488,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09011,보건의료,0,391,3016,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09010,군사,8,391,55971,True,True,SUCCESS,2,,0.000287,2.046036,0.014293
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09009,문화예술,15,391,143433,True,True,SUCCESS,1,,0.000538,3.836317,0.010458
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09008,종교신앙,0,391,24196,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09007,사회생활,27,391,358723,True,True,SUCCESS,1,,0.000968,6.905371,0.007527
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09006,전통과학,0,391,16745,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09005,교통/통신,1,391,42116,True,True,SUCCESS,1,,3.6e-05,0.255754,0.002374
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09004,산업/생업,1,391,238102,True,True,SUCCESS,1,,3.6e-05,0.255754,0.00042
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09003,주,25,391,315824,True,True,SUCCESS,1,,0.000897,6.393862,0.007916
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09002,식,92,391,987905,True,True,SUCCESS,1,,0.0033,23.529412,0.009313
+JOINT,material_purpose,material,PS08017,칠기,purpose,PS09001,의,1,391,60572,True,True,SUCCESS,1,,3.6e-05,0.255754,0.001651
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09099,기타자료,110,26325,43188,True,True,SUCCESS,1,,0.003945,0.417854,0.2547
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09013,미디어,8860,26325,107555,True,True,SUCCESS,1,,0.317779,33.65622,8.237646
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09012,과학기술,29,26325,488,True,True,SUCCESS,1,,0.00104,0.110161,5.942623
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09011,보건의료,146,26325,3016,True,True,SUCCESS,1,,0.005237,0.554606,4.840849
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09010,군사,97,26325,55971,True,True,SUCCESS,1,,0.003479,0.368471,0.173304
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09009,문화예술,5689,26325,143433,True,True,SUCCESS,1,,0.204046,21.610636,3.966312
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09008,종교신앙,13,26325,24196,True,True,SUCCESS,1,,0.000466,0.049383,0.053728
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09007,사회생활,1925,26325,358723,True,True,SUCCESS,1,,0.069043,7.312441,0.536626
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09006,전통과학,142,26325,16745,True,True,SUCCESS,1,,0.005093,0.539411,0.848014
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09005,교통/통신,911,26325,42116,True,True,SUCCESS,1,,0.032675,3.460589,2.163073
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09004,산업/생업,855,26325,238102,True,True,SUCCESS,1,,0.030666,3.247863,0.35909
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09003,주,2044,26325,315824,True,True,SUCCESS,1,,0.073312,7.764482,0.647196
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09002,식,548,26325,987905,True,True,SUCCESS,1,,0.019655,2.081671,0.055471
+JOINT,material_purpose,material,PS08016,합성재질,purpose,PS09001,의,1113,26325,60572,True,True,SUCCESS,1,,0.03992,4.22792,1.837483
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09099,기타자료,0,217,43188,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09013,미디어,1,217,107555,True,True,SUCCESS,1,,3.6e-05,0.460829,0.00093
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09012,과학기술,0,217,488,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09011,보건의료,1,217,3016,True,True,SUCCESS,1,,3.6e-05,0.460829,0.033156
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09010,군사,2,217,55971,True,True,SUCCESS,1,,7.2e-05,0.921659,0.003573
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09009,문화예술,4,217,143433,True,True,SUCCESS,1,,0.000143,1.843318,0.002789
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09008,종교신앙,0,217,24196,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09007,사회생활,9,217,358723,True,True,SUCCESS,1,,0.000323,4.147465,0.002509
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09006,전통과학,1,217,16745,True,True,SUCCESS,1,,3.6e-05,0.460829,0.005972
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09005,교통/통신,0,217,42116,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09004,산업/생업,45,217,238102,True,True,SUCCESS,1,,0.001614,20.737327,0.018899
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09003,주,16,217,315824,True,True,SUCCESS,1,,0.000574,7.373272,0.005066
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09002,식,2,217,987905,True,True,SUCCESS,1,,7.2e-05,0.921659,0.000202
+JOINT,material_purpose,material,PS08015,고무,purpose,PS09001,의,119,217,60572,True,True,SUCCESS,1,,0.004268,54.83871,0.19646
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09099,기타자료,310,561,43188,True,True,SUCCESS,1,,0.011119,55.258467,0.717792
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09013,미디어,105,561,107555,True,True,SUCCESS,1,,0.003766,18.716578,0.097624
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09012,과학기술,19,561,488,True,True,SUCCESS,1,,0.000681,3.386809,3.893443
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09011,보건의료,0,561,3016,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09010,군사,0,561,55971,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09009,문화예술,0,561,143433,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09008,종교신앙,0,561,24196,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09007,사회생활,0,561,358723,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09006,전통과학,60,561,16745,True,True,SUCCESS,1,,0.002152,10.695187,0.358316
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09005,교통/통신,0,561,42116,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09004,산업/생업,0,561,238102,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09003,주,0,561,315824,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09002,식,0,561,987905,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08014,화석,purpose,PS09001,의,0,561,60572,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09099,기타자료,28,421,43188,True,True,SUCCESS,1,,0.001004,6.650831,0.064833
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09013,미디어,50,421,107555,True,True,SUCCESS,1,,0.001793,11.876485,0.046488
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09012,과학기술,4,421,488,True,True,SUCCESS,1,,0.000143,0.950119,0.819672
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09011,보건의료,1,421,3016,True,True,SUCCESS,1,,3.6e-05,0.23753,0.033156
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09010,군사,0,421,55971,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09009,문화예술,8,421,143433,True,True,SUCCESS,1,,0.000287,1.900238,0.005578
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09008,종교신앙,4,421,24196,True,True,SUCCESS,1,,0.000143,0.950119,0.016532
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09007,사회생활,23,421,358723,True,True,SUCCESS,1,,0.000825,5.463183,0.006412
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09006,전통과학,27,421,16745,True,True,SUCCESS,1,,0.000968,6.413302,0.161242
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09005,교통/통신,8,421,42116,True,True,SUCCESS,1,,0.000287,1.900238,0.018995
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09004,산업/생업,56,421,238102,True,True,SUCCESS,1,,0.002009,13.301663,0.023519
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09003,주,42,421,315824,True,True,SUCCESS,1,,0.001506,9.976247,0.013299
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09002,식,2,421,987905,True,True,SUCCESS,1,,7.2e-05,0.475059,0.000202
+JOINT,material_purpose,material,PS08013,광물,purpose,PS09001,의,2,421,60572,True,True,SUCCESS,1,,7.2e-05,0.475059,0.003302
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09099,기타자료,76,1909,43188,True,True,SUCCESS,1,,0.002726,3.981142,0.175975
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09013,미디어,111,1909,107555,True,True,SUCCESS,1,,0.003981,5.814563,0.103203
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09012,과학기술,0,1909,488,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09011,보건의료,0,1909,3016,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09010,군사,1,1909,55971,True,True,SUCCESS,1,,3.6e-05,0.052383,0.001787
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09009,문화예술,977,1909,143433,True,True,SUCCESS,1,,0.035042,51.178628,0.681154
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09008,종교신앙,8,1909,24196,True,True,SUCCESS,1,,0.000287,0.419068,0.033063
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09007,사회생활,5,1909,358723,True,True,SUCCESS,2,,0.000179,0.261917,0.001394
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09006,전통과학,5,1909,16745,True,True,SUCCESS,1,,0.000179,0.261917,0.02986
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09005,교통/통신,0,1909,42116,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09004,산업/생업,50,1909,238102,True,True,SUCCESS,1,,0.001793,2.619172,0.020999
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09003,주,31,1909,315824,True,True,SUCCESS,1,,0.001112,1.623887,0.009816
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09002,식,49,1909,987905,True,True,SUCCESS,1,,0.001757,2.566789,0.00496
+JOINT,material_purpose,material,PS08012,종자,purpose,PS09001,의,13,1909,60572,True,True,SUCCESS,1,,0.000466,0.680985,0.021462
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09099,기타자료,169,52521,43188,True,True,SUCCESS,1,,0.006061,0.321776,0.391312
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09013,미디어,36,52521,107555,True,True,SUCCESS,1,,0.001291,0.068544,0.033471
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09012,과학기술,0,52521,488,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09011,보건의료,10,52521,3016,True,True,SUCCESS,1,,0.000359,0.01904,0.331565
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09010,군사,349,52521,55971,True,True,SUCCESS,1,,0.012517,0.664496,0.623537
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09009,문화예술,3690,52521,143433,True,True,SUCCESS,1,,0.132348,7.025761,2.57263
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09008,종교신앙,1242,52521,24196,True,True,SUCCESS,1,,0.044546,2.364768,5.13308
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09007,사회생활,2955,52521,358723,True,True,SUCCESS,1,,0.105986,5.626321,0.823755
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09006,전통과학,18,52521,16745,True,True,SUCCESS,1,,0.000646,0.034272,0.107495
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09005,교통/통신,67,52521,42116,True,True,SUCCESS,1,,0.002403,0.127568,0.159084
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09004,산업/생업,717,52521,238102,True,True,SUCCESS,1,,0.025716,1.365168,0.301131
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09003,주,4453,52521,315824,True,True,SUCCESS,1,,0.159714,8.478513,1.409963
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09002,식,346,52521,987905,True,True,SUCCESS,1,,0.01241,0.658784,0.035024
+JOINT,material_purpose,material,PS08011,사직,purpose,PS09001,의,29942,52521,60572,True,True,SUCCESS,1,,1.073921,57.009577,49.432081
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09099,기타자료,133,3616,43188,True,True,SUCCESS,1,,0.00477,3.678097,0.307956
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09013,미디어,15,3616,107555,True,True,SUCCESS,1,,0.000538,0.414823,0.013946
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09012,과학기술,3,3616,488,True,True,SUCCESS,1,,0.000108,0.082965,0.614754
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09011,보건의료,4,3616,3016,True,True,SUCCESS,1,,0.000143,0.110619,0.132626
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09010,군사,62,3616,55971,True,True,SUCCESS,1,,0.002224,1.714602,0.110772
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09009,문화예술,158,3616,143433,True,True,SUCCESS,1,,0.005667,4.369469,0.110156
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09008,종교신앙,33,3616,24196,True,True,SUCCESS,1,,0.001184,0.912611,0.136386
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09007,사회생활,87,3616,358723,True,True,SUCCESS,1,,0.00312,2.405973,0.024253
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09006,전통과학,10,3616,16745,True,True,SUCCESS,1,,0.000359,0.276549,0.059719
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09005,교통/통신,82,3616,42116,True,True,SUCCESS,1,,0.002941,2.267699,0.1947
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09004,산업/생업,101,3616,238102,True,True,SUCCESS,1,,0.003623,2.793142,0.042419
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09003,주,453,3616,315824,True,True,SUCCESS,1,,0.016248,12.527655,0.143434
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09002,식,27,3616,987905,True,True,SUCCESS,1,,0.000968,0.746681,0.002733
+JOINT,material_purpose,material,PS08010,피모,purpose,PS09001,의,1736,3616,60572,True,True,SUCCESS,1,,0.062265,48.00885,2.866011
+JOINT,material_purpose,material,PS08009,지,purpose,PS09099,기타자료,3664,556638,43188,True,True,SUCCESS,1,,0.131416,0.658237,8.483838
+JOINT,material_purpose,material,PS08009,지,purpose,PS09013,미디어,52900,556638,107555,True,True,SUCCESS,1,,1.897348,9.503483,49.184138
+JOINT,material_purpose,material,PS08009,지,purpose,PS09012,과학기술,247,556638,488,True,True,SUCCESS,1,,0.008859,0.044374,50.614754
+JOINT,material_purpose,material,PS08009,지,purpose,PS09011,보건의료,1879,556638,3016,True,True,SUCCESS,1,,0.067394,0.337562,62.301061
+JOINT,material_purpose,material,PS08009,지,purpose,PS09010,군사,2278,556638,55971,True,True,SUCCESS,1,,0.081704,0.409243,4.069965
+JOINT,material_purpose,material,PS08009,지,purpose,PS09009,문화예술,111023,556638,143433,True,True,SUCCESS,1,,3.982028,19.945279,77.404084
+JOINT,material_purpose,material,PS08009,지,purpose,PS09008,종교신앙,11611,556638,24196,True,True,SUCCESS,1,,0.416448,2.085916,47.987271
+JOINT,material_purpose,material,PS08009,지,purpose,PS09007,사회생활,156597,556638,358723,True,True,SUCCESS,1,,5.616617,28.132646,43.654017
+JOINT,material_purpose,material,PS08009,지,purpose,PS09006,전통과학,7899,556638,16745,True,True,SUCCESS,1,,0.283311,1.419055,47.17229
+JOINT,material_purpose,material,PS08009,지,purpose,PS09005,교통/통신,35808,556638,42116,True,True,SUCCESS,1,,1.284315,6.432906,85.022319
+JOINT,material_purpose,material,PS08009,지,purpose,PS09004,산업/생업,21180,556638,238102,True,True,SUCCESS,1,,0.759657,3.804986,8.895347
+JOINT,material_purpose,material,PS08009,지,purpose,PS09003,주,10048,556638,315824,True,True,SUCCESS,1,,0.360389,1.805123,3.181519
+JOINT,material_purpose,material,PS08009,지,purpose,PS09002,식,578,556638,987905,True,True,SUCCESS,1,,0.020731,0.103838,0.058508
+JOINT,material_purpose,material,PS08009,지,purpose,PS09001,의,1515,556638,60572,True,True,SUCCESS,1,,0.054338,0.27217,2.501156
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09099,기타자료,899,9782,43188,True,True,SUCCESS,1,,0.032244,9.19035,2.081597
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09013,미디어,132,9782,107555,True,True,SUCCESS,1,,0.004734,1.349417,0.122728
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09012,과학기술,4,9782,488,True,True,SUCCESS,1,,0.000143,0.040891,0.819672
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09011,보건의료,0,9782,3016,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09010,군사,817,9782,55971,True,True,SUCCESS,1,,0.029303,8.352075,1.459684
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09009,문화예술,505,9782,143433,True,True,SUCCESS,1,,0.018113,5.162543,0.352081
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09008,종교신앙,233,9782,24196,True,True,SUCCESS,1,,0.008357,2.381926,0.962969
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09007,사회생활,381,9782,358723,True,True,SUCCESS,1,,0.013665,3.894909,0.10621
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09006,전통과학,96,9782,16745,True,True,SUCCESS,1,,0.003443,0.981394,0.573305
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09005,교통/통신,7,9782,42116,True,True,SUCCESS,1,,0.000251,0.07156,0.016621
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09004,산업/생업,4498,9782,238102,True,True,SUCCESS,1,,0.161328,45.982417,1.889106
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09003,주,496,9782,315824,True,True,SUCCESS,1,,0.01779,5.070538,0.157049
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09002,식,51,9782,987905,True,True,SUCCESS,1,,0.001829,0.521366,0.005162
+JOINT,material_purpose,material,PS08008,골각패갑,purpose,PS09001,의,645,9782,60572,True,True,SUCCESS,1,,0.023134,6.593744,1.064848
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09099,기타자료,2503,87794,43188,True,True,SUCCESS,1,,0.089774,2.850992,5.795591
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09013,미디어,623,87794,107555,True,True,SUCCESS,1,,0.022345,0.709616,0.579239
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09012,과학기술,6,87794,488,True,True,SUCCESS,1,,0.000215,0.006834,1.229508
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09011,보건의료,68,87794,3016,True,True,SUCCESS,1,,0.002439,0.077454,2.254642
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09010,군사,586,87794,55971,True,True,SUCCESS,1,,0.021018,0.667472,1.046971
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09009,문화예술,9803,87794,143433,True,True,SUCCESS,1,,0.351601,11.165911,6.83455
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09008,종교신앙,1377,87794,24196,True,True,SUCCESS,1,,0.049388,1.568444,5.691023
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09007,사회생활,13165,87794,358723,True,True,SUCCESS,1,,0.472185,14.99533,3.669963
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09006,전통과학,3760,87794,16745,True,True,SUCCESS,1,,0.134859,4.282753,22.454464
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09005,교통/통신,399,87794,42116,True,True,SUCCESS,1,,0.014311,0.454473,0.947383
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09004,산업/생업,16027,87794,238102,True,True,SUCCESS,1,,0.574835,18.255234,6.731149
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09003,주,14429,87794,315824,True,True,SUCCESS,1,,0.517521,16.435064,4.568684
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09002,식,10549,87794,987905,True,True,SUCCESS,1,,0.378358,12.015627,1.067815
+JOINT,material_purpose,material,PS08007,나무,purpose,PS09001,의,1677,87794,60572,True,True,SUCCESS,1,,0.060148,1.910153,2.768606
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09099,기타자료,91,6652,43188,True,True,SUCCESS,1,,0.003264,1.36801,0.210707
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09013,미디어,0,6652,107555,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09012,과학기술,0,6652,488,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09011,보건의료,0,6652,3016,True,False,SUCCESS,1,,0.0,0.0,0.0
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09010,군사,3,6652,55971,True,True,SUCCESS,1,,0.000108,0.045099,0.00536
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09009,문화예술,301,6652,143433,True,True,SUCCESS,1,,0.010796,4.524955,0.209854
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09008,종교신앙,40,6652,24196,True,True,SUCCESS,1,,0.001435,0.601323,0.165317
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09007,사회생활,67,6652,358723,True,True,SUCCESS,1,,0.002403,1.007216,0.018677
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09006,전통과학,12,6652,16745,True,True,SUCCESS,1,,0.00043,0.180397,0.071663
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09005,교통/통신,12,6652,42116,True,True,SUCCESS,1,,0.00043,0.180397,0.028493
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09004,산업/생업,2458,6652,238102,True,True,SUCCESS,1,,0.08816,36.951293,1.032331
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09003,주,780,6652,315824,True,True,SUCCESS,1,,0.027976,11.725797,0.246973
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09002,식,879,6652,987905,True,True,SUCCESS,1,,0.031527,13.214071,0.088976
+JOINT,material_purpose,material,PS08006,초제,purpose,PS09001,의,572,6652,60572,True,True,SUCCESS,1,,0.020516,8.598918,0.944331
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09099,기타자료,288,62163,43188,True,True,SUCCESS,1,,0.01033,0.463298,0.666852
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09013,미디어,37328,62163,107555,True,True,SUCCESS,1,,1.338832,60.048582,34.705964
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09012,과학기술,23,62163,488,True,True,SUCCESS,1,,0.000825,0.037,4.713115
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09011,보건의료,126,62163,3016,True,True,SUCCESS,1,,0.004519,0.202693,4.177719
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09010,군사,15,62163,55971,True,True,SUCCESS,1,,0.000538,0.02413,0.0268
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09009,문화예술,115,62163,143433,True,True,SUCCESS,1,,0.004125,0.184998,0.080177
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09008,종교신앙,137,62163,24196,True,True,SUCCESS,1,,0.004914,0.220388,0.566209
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09007,사회생활,2463,62163,358723,True,True,SUCCESS,1,,0.08834,3.962164,0.686602
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09006,전통과학,244,62163,16745,True,True,SUCCESS,1,,0.008751,0.392516,1.457151
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09005,교통/통신,49,62163,42116,True,True,SUCCESS,1,,0.001757,0.078825,0.116345
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09004,산업/생업,670,62163,238102,True,True,SUCCESS,1,,0.024031,1.077812,0.281392
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09003,주,416,62163,315824,True,True,SUCCESS,1,,0.014921,0.669208,0.131719
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09002,식,1412,62163,987905,True,True,SUCCESS,1,,0.050644,2.271448,0.142929
+JOINT,material_purpose,material,PS08005,유리/보석,purpose,PS09001,의,8902,62163,60572,True,True,SUCCESS,1,,0.319285,14.320416,14.696559
+JOINT,material_purpose,material,PS08004,석,purpose,PS09099,기타자료,14030,186709,43188,True,True,SUCCESS,1,,0.50321,7.514367,32.485876
+JOINT,material_purpose,material,PS08004,석,purpose,PS09013,미디어,454,186709,107555,True,True,SUCCESS,1,,0.016283,0.243159,0.42211
+JOINT,material_purpose,material,PS08004,석,purpose,PS09012,과학기술,6,186709,488,True,True,SUCCESS,1,,0.000215,0.003214,1.229508
+JOINT,material_purpose,material,PS08004,석,purpose,PS09011,보건의료,23,186709,3016,True,True,SUCCESS,1,,0.000825,0.012319,0.762599
+JOINT,material_purpose,material,PS08004,석,purpose,PS09010,군사,12969,186709,55971,True,True,SUCCESS,1,,0.465155,6.946103,23.170928
+JOINT,material_purpose,material,PS08004,석,purpose,PS09009,문화예술,1576,186709,143433,True,True,SUCCESS,1,,0.056526,0.844094,1.098771
+JOINT,material_purpose,material,PS08004,석,purpose,PS09008,종교신앙,,186709,24196,False,False,FAIL,3,RuntimeError,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09007,사회생활,,186709,358723,False,False,FAIL,3,RuntimeError,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09006,전통과학,,186709,16745,False,False,FAIL,3,RuntimeError,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09005,교통/통신,,186709,42116,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09004,산업/생업,,186709,238102,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09003,주,,186709,315824,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09002,식,,186709,987905,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08004,석,purpose,PS09001,의,,186709,60572,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09099,기타자료,,340160,43188,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09013,미디어,,340160,107555,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09012,과학기술,,340160,488,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09011,보건의료,,340160,3016,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09010,군사,,340160,55971,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09009,문화예술,,340160,143433,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09008,종교신앙,,340160,24196,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09007,사회생활,,340160,358723,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09006,전통과학,,340160,16745,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09005,교통/통신,,340160,42116,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09004,산업/생업,,340160,238102,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09003,주,,340160,315824,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09002,식,,340160,987905,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08003,도자기,purpose,PS09001,의,,340160,60572,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09099,기타자료,,1110403,43188,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09013,미디어,,1110403,107555,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09012,과학기술,,1110403,488,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09011,보건의료,,1110403,3016,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09010,군사,,1110403,55971,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09009,문화예술,,1110403,143433,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09008,종교신앙,,1110403,24196,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09007,사회생활,,1110403,358723,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09006,전통과학,,1110403,16745,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09005,교통/통신,,1110403,42116,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09004,산업/생업,,1110403,238102,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09003,주,,1110403,315824,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09002,식,,1110403,987905,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08002,토제,purpose,PS09001,의,,1110403,60572,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09099,기타자료,,281291,43188,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09013,미디어,,281291,107555,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09012,과학기술,,281291,488,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09011,보건의료,,281291,3016,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09010,군사,,281291,55971,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09009,문화예술,,281291,143433,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09008,종교신앙,,281291,24196,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09007,사회생활,,281291,358723,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09006,전통과학,,281291,16745,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09005,교통/통신,,281291,42116,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09004,산업/생업,,281291,238102,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09003,주,,281291,315824,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09002,식,,281291,987905,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
+JOINT,material_purpose,material,PS08001,금속,purpose,PS09001,의,,281291,60572,False,False,SKIPPED,0,연속 요청 실패로 API 호출 중단,,,
