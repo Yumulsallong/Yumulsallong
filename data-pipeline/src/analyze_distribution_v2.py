@@ -17,9 +17,10 @@ RESULT_DIR = BASE_DIR / "results" / "v2" / "distribution"
 
 NATIONALITY_CODE = "PS06001"
 
-REQUEST_INTERVAL = 0.5
-MAX_ATTEMPTS = 3
-RETRY_DELAY = 1.0
+# 지수 백오프 설정
+REQUEST_INTERVAL = 0.5  # 모든 요청 이후 적용하는 기본 대기 시간
+MAX_ATTEMPTS = 3    # 최초 요청을 포함한 최대 시도 횟수
+RETRY_DELAY = 1.0   # 재시도 대기 시간의 기본값
 MAX_CONSECUTIVE_FAILURES = 3
 
 CODE_PAGE_SIZE = 100
@@ -130,6 +131,7 @@ class ApiRequestManager:
                     f"{last_error}"
                 )
 
+                # 실제 백오프 구현 부분
                 if attempt < MAX_ATTEMPTS:
                     time.sleep(
                         RETRY_DELAY * (2 ** (attempt - 1))
@@ -138,6 +140,7 @@ class ApiRequestManager:
             finally:
                 time.sleep(REQUEST_INTERVAL)
 
+        # 서킷 브레이커 패턴의 중단 개념을 단순하게 적용
         self.consecutive_failures += 1
 
         if (
@@ -146,10 +149,7 @@ class ApiRequestManager:
         ):
             self.stopped = True
 
-            print(
-                "[STOP] 연속 요청 실패로 "
-                "추가 API 호출을 중단합니다."
-            )
+            print("[STOP] 연속 요청 실패로 추가 API 호출을 중단합니다.")
 
         raise RequestError(
             last_error,
@@ -505,6 +505,7 @@ def summarize_distribution(
         for row in records
     )
 
+    # 성공 분류 건수 합계
     count_sum = sum(
         row["count"] for row in successful
     )
@@ -552,7 +553,8 @@ def summarize_distribution(
         "complete": complete,
         "count_range_passed": count_range_passed,
 
-        # 전체 분류 조사 성공 시에만 계산한다.
+        # 전체 분류 조사 성공 시에만 계산
+        # 모집단과의 차이 및 비율 계산
         "population_count_difference": (
             total_start - count_sum
             if complete else None
