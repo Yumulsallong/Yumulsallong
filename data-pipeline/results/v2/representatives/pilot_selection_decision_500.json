@@ -1,0 +1,210 @@
+{
+  "run_id": "20261221T163735524128Z",
+  "model_id": "E_C",
+  "source_data_sha256": "d3f44ccba1df235ac9f968a7e78507060c71fd9eb928000f75dd76e63ef76045",
+  "candidate_audit_sha256": "48520b9217e27b6a25d057d67f5d43af9502cd58e9d9a7385eaff046cb453a35",
+  "similarity_summary_sha256": "ffaf0ffcd62b5ed53f2521c63a4ab8df058c69662d23250a2c9b80ac245577e4",
+  "similarity_matrix_sha256": "fcc251d342e9f3f3c693c5a3e4867383a7f892c89e3c80b63c7460c48a70f676",
+  "artifact_index_sha256": "58af55196a87a2a9a47dda45cb197388ded80d6dd37f03a32012b6a555f58b65",
+  "constrained_summary_sha256": "fdc92ce52aa2abb1d3cb62234c13399f431948a6ecfefaf018ccd480a9da27c0",
+  "target_count": 500,
+  "candidate_count": 301,
+  "selected_k": 8,
+  "worldcup_match_count": 7,
+  "evaluation_objectives": [
+    "adjusted_all_inverse_coverage",
+    "adjusted_eligible_inverse_coverage",
+    "pairwise_diversity",
+    "material_count",
+    "era_count"
+  ],
+  "objective_direction": "MAXIMIZE",
+  "service_requirements": {
+    "max_material_frequency": 2,
+    "max_era_frequency": 2,
+    "min_known_era_count": 4
+  },
+  "normalization_method": "divide by maximum observed metric across all unique selection sets",
+  "reference_maxima": {
+    "adjusted_all_inverse_coverage": 0.2934676011443469,
+    "adjusted_eligible_inverse_coverage": 0.3134792305750494,
+    "pairwise_diversity": 0.16278307473698675,
+    "material_count": 8.0,
+    "era_count": 6.0
+  },
+  "decision_method": "service eligibility filter, Pareto front, maximin relative attainment",
+  "sensitivity_weights": {
+    "BALANCED": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "COVERAGE_PRIORITY": [
+      0.35,
+      0.35,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "DIVERSITY_PRIORITY": [
+      0.15,
+      0.15,
+      0.3,
+      0.2,
+      0.2
+    ]
+  },
+  "selected_set_id": "S12",
+  "selected_experiment_id": "ALL_ADJUSTED_INVERSE_C3",
+  "selected_configuration": {
+    "demand_scope": "ALL",
+    "similarity_mode": "ADJUSTED",
+    "weight_policy": "INVERSE",
+    "constraint_id": "C3",
+    "constraint": {
+      "max_material": 1,
+      "max_era": 2
+    }
+  },
+  "equivalent_experiment_ids": [
+    "ALL_ADJUSTED_INVERSE_C3"
+  ],
+  "selected_metrics": {
+    "adjusted_all_inverse_coverage": 0.27325150938809073,
+    "adjusted_eligible_inverse_coverage": 0.29160339521325507,
+    "pairwise_diversity": 0.1608769667926541,
+    "material_count": 8,
+    "era_count": 5
+  },
+  "raw_all_coverage": 0.8748909368027907,
+  "raw_eligible_coverage": 0.878551018580981,
+  "minimum_attainment": 0.8333333333333334,
+  "mean_attainment": 0.9365905741914717,
+  "sensitivity": [
+    {
+      "scenario": "MAXIMIN",
+      "selection_set_id": "S12",
+      "experiment_id": "ALL_ADJUSTED_INVERSE_C3",
+      "score": 0.8333333333333334,
+      "same_as_primary": true,
+      "adjusted_all_inverse_coverage": 0.27325150938809073,
+      "adjusted_eligible_inverse_coverage": 0.29160339521325507,
+      "pairwise_diversity": 0.1608769667926541,
+      "material_count": 8,
+      "era_count": 5
+    },
+    {
+      "scenario": "BALANCED",
+      "selection_set_id": "S12",
+      "experiment_id": "ALL_ADJUSTED_INVERSE_C3",
+      "score": 0.9365905741914717,
+      "same_as_primary": true,
+      "adjusted_all_inverse_coverage": 0.27325150938809073,
+      "adjusted_eligible_inverse_coverage": 0.29160339521325507,
+      "pairwise_diversity": 0.1608769667926541,
+      "material_count": 8,
+      "era_count": 5
+    },
+    {
+      "scenario": "COVERAGE_PRIORITY",
+      "selection_set_id": "S12",
+      "experiment_id": "ALL_ADJUSTED_INVERSE_C3",
+      "score": 0.9336275457809976,
+      "same_as_primary": true,
+      "adjusted_all_inverse_coverage": 0.27325150938809073,
+      "adjusted_eligible_inverse_coverage": 0.29160339521325507,
+      "pairwise_diversity": 0.1608769667926541,
+      "material_count": 8,
+      "era_count": 5
+    },
+    {
+      "scenario": "DIVERSITY_PRIORITY",
+      "selection_set_id": "S04",
+      "experiment_id": "ALL_ADJUSTED_SQRT_INVERSE_C3",
+      "score": 0.9437128113453528,
+      "same_as_primary": false,
+      "adjusted_all_inverse_coverage": 0.27302120269699304,
+      "adjusted_eligible_inverse_coverage": 0.2873494947022297,
+      "pairwise_diversity": 0.16278307473698675,
+      "material_count": 8,
+      "era_count": 5
+    }
+  ],
+  "selected_ids": [
+    "PS0100100600108877900000",
+    "PS0100100102401079400000",
+    "PS0100101000100702900000",
+    "PS0100100901200134300000",
+    "PS0100325000100130200000",
+    "PS0100206600203063900000",
+    "PS0100308700204648600000",
+    "PS0100301900200192500000"
+  ],
+  "selection_validation": {
+    "selected_count": 8,
+    "unique_id_count": 8,
+    "unique_name_count": 8,
+    "eligibility_passed": true,
+    "match_count": 7,
+    "passed": true
+  },
+  "constraint_validation": {
+    "material_group_count": 8,
+    "era_group_count": 6,
+    "maximum_material_frequency": 1,
+    "maximum_era_frequency": 2,
+    "unknown_era_count": 1,
+    "material_constraint_passed": true,
+    "era_constraint_passed": true,
+    "material_counts": {
+      "PS08003": 1,
+      "PS08009": 1,
+      "PS08002": 1,
+      "PS08001": 1,
+      "PS08007": 1,
+      "PS08005": 1,
+      "PS08004": 1,
+      "PS08010": 1
+    },
+    "era_counts": {
+      "조선": 2,
+      "광복이후": 2,
+      "삼국": 1,
+      "__UNKNOWN_ERA__": 1,
+      "청동기": 1,
+      "일제강점": 1
+    },
+    "passed": true
+  },
+  "validation": {
+    "experiment_count": 24,
+    "unique_selection_count": 14,
+    "duplicate_selection_count": 10,
+    "feasible_selection_count": 7,
+    "global_pareto_count": 12,
+    "feasible_pareto_count": 6,
+    "all_experiments_recalculated": true,
+    "group_count_passed": true,
+    "primary_count_passed": true,
+    "primary_pareto_passed": true,
+    "service_requirement_passed": true,
+    "selected_count_passed": true,
+    "selection_validation_passed": true,
+    "constraint_validation_passed": true,
+    "passed": true
+  },
+  "output_sha256": {
+    "pilot_selection_comparison_500.csv": "04abe13904309e6307ed740982a8167071cc9ba76981d253ce2814ef42b8659d",
+    "pilot_selection_pareto_500.csv": "e63d4cd73b2d08e04342e30a2fd01025ca734703ba960d53731b1d17360e2390",
+    "pilot_selection_sensitivity_500.csv": "2c64d86ee1467112a13e66d8c69646aeedb851b0a5cfc7be0fc31ed178ede708",
+    "pilot_selected_representatives_500.csv": "c627a94d9483db19277f653174e3bbfed394f6ef8dab6b4ff552be317f92f8bf"
+  },
+  "sample_size_validation_completed": false,
+  "human_review_completed": false,
+  "image_validation_completed": false,
+  "production_finalized": false,
+  "selection_status": "PILOT_SELECTED",
+  "overall_passed": true
+}
