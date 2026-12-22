@@ -1,4 +1,4 @@
 ﻿replacement_rank,run_id,selection_order,artifact_id,original_name,era,material,purpose,museum,description,display_name,identity_check,image_check,visual_check,usage_check,source_page,decision,reason
 1,20261221T163735524128Z,2,PS0100328800200643700000,정착지 (전),광복이후,지,,한국만화박물관,,정착지 (전),U,U,U,U,https://emuseum.go.kr/detail?relicId=PS0100328800200643700000,REVIEW,대체 유물의 정보 및 이미지와 이용 조건 확인 필요
 2,20261221T163735524128Z,2,PS0100328800400122700000,백제,광복이후,지,,한국만화박물관,,백제,U,U,U,U,https://emuseum.go.kr/detail?relicId=PS0100328800400122700000,REVIEW,대체 유물의 정보 및 이미지와 이용 조건 확인 필요
-3,20261221T163735524128Z,2,PS0100328800200257000000,도깨비 감투 (3),광복이후,지,,한국만화박물관,,도깨비 감투 (3),PASS,PASS,PASS,PASS,https://emuseum.go.kr/detail?relicId=PS0100328800200257000000,APPROVE,대체 유물의 정보 및 이미지와 이용 조건 확인 필요
+3,20261221T163735524128Z,2,PS0100328800200257000000,도깨비 감투 (3),광복이후,지,,한국만화박물관,,도깨비 감투 (3),PASS,PASS,PASS,PASS,https://emuseum.go.kr/detail?relicId=PS0100328800200257000000,APPROVE,수동 검토 및 서비스 참가 적합성 기준 충족
